@@ -8,16 +8,15 @@ Tài liệu hướng dẫn chi tiết từng bước cho nhóm **5 người** th
 
 ### A. Phân vai Round 1 (Kickoff → Task 5)
 
-| Thành viên | Vai trò (Round 1) | Clip tự cắt (Task 0) | Clip gán nhãn (Task 3) | Nhiệm vụ xuyên suốt |
+| Thành viên | Vai trò (Round 1) | Clip tự cắt & tự gán (Task 0 & Task 3) | Tổng frame gán (Round 1) | Nhiệm vụ xuyên suốt |
 | :--- | :--- | :--- | :--- | :--- |
-| **Mem 1** | **Annotator 1 + Data Lead** | `c01`, `c02` (**2 clip** = 40 frame) | `c01`, `c02` (overlap) + `c03`, `c04` (riêng) = **80 frame** | Điều phối Task 0: tự cắt `c01–c02`, gom `sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`), chạy `check_dataset.py`, tạo task CVAT, giải trình nguồn với coach lúc 10:05. Gán độc lập 4 clip. |
-| **Mem 2** | **Annotator 2** | `c03`, `c04` (**2 clip** = 40 frame) | `c01`, `c02` (overlap) + `c05`, `c06` (riêng) = **80 frame** | Tự cắt `c03–c04`; hỗ trợ tìm/tải video Creative Commons (nếu thiếu); gán độc lập 4 clip; ghi nhận edge case. |
-| **Mem 3** | **Annotator 3** | `c05`, `c06` (**2 clip** = 40 frame) | `c01`, `c02` (overlap) + `c07`, `c08` (riêng) = **80 frame** | Tự cắt `c05–c06`; chạy pre-label thử nghiệm ở Task 2; gán độc lập 4 clip; ghi nhận edge case. |
-| **Mem 4** | **Reviewer / QA** | `c07`, `c08` (**2 clip** = 40 frame) | `c09` (riêng) = **20 frame** | Tự cắt `c07–c08`; gán `c09`; kiểm chéo clip riêng của Mem 1–3 (ghi lỗi vào `qc2_sheet.csv`); tổng hợp & chốt **team-gold** cho `c01`, `c02`. |
-| **Mem 5** | **Guideline Owner** | `c09`, `c10` (**2 clip** = 40 frame) | `c10` (riêng) = **20 frame** | Tự cắt `c09–c10`; gán `c10`; soạn `guideline_v0.md` (1 trang), giữ `edge_cases.csv`, gửi Google Form đề xuất, cập nhật `guideline_v1.md` + `changelog.md`, quản lý Drive & Sheet nhóm. |
+| **Mem 1** | **Annotator 1 + Data Lead** | Tự cắt & gán `c01`, `c02` (**2 overlap clip**) | **40 frame** (+ Data Lead) | Điều phối Task 0: tự cắt `c01–c02`, gom `sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`), chạy `check_dataset.py`, tạo task CVAT cho cả nhóm, giải trình nguồn với coach lúc 10:05. |
+| **Mem 2** | **Annotator 2** | Tự cắt & tự gán `c03`, `c04` + gán overlap `c01`, `c02` | **80 frame** | Tự cắt & gán `c03–c04` trên máy mình; hỗ trợ tải video Creative Commons (nếu thiếu); gán độc lập `c01–c02`; ghi edge case. |
+| **Mem 3** | **Annotator 3** | Tự cắt & tự gán `c05`, `c06` + gán overlap `c01`, `c02` | **80 frame** | Tự cắt & gán `c05–c06` trên máy mình; chạy pre-label thử nghiệm ở Task 2; gán độc lập `c01–c02`; ghi edge case. |
+| **Mem 4** | **Reviewer / QA** | Tự cắt & tự gán `c07`, `c08` | **40 frame** (+ QA) | Tự cắt & tự gán `c07–c08`; kiểm chéo clip riêng của Mem 2–3 (ghi `qc2_sheet.csv`); tổng hợp & chốt **team-gold** cho `c01`, `c02`. |
+| **Mem 5** | **Guideline Owner** | Tự cắt & tự gán `c09`, `c10` | **40 frame** (+ Guideline) | Tự cắt & tự gán `c09–c10`; soạn `guideline_v0.md` (1 trang), giữ `edge_cases.csv`, gửi Google Form đề xuất, cập nhật `guideline_v1.md` + `changelog.md`, quản lý Drive & Sheet nhóm. |
 
-> **Vì sao ở Task 0 ai cũng cắt 2 clip, nhưng ở Task 3 Mem 4 & Mem 5 chỉ gán 1 clip riêng?**
-> Theo đúng quy định đề bài, nhóm 5 người có 2 overlap clip (`c01`, `c02`) + 8 clip riêng (`c03`–`c10`). 3 Annotator gán 6 clip riêng (`3 × 2`), còn **Reviewer** và **Guideline Owner** chỉ gán mỗi người 1 clip riêng để dành thời gian làm công việc kiểm chéo QA, chốt `team-gold`, viết guideline và nộp form.
+> **Ưu điểm của cách chia này:** **Không ai phải gửi file video gốc (`raw/*.mp4`) cho nhau.** Mỗi người giữ 2 video trên máy mình, tự cắt ra 2 thư mục ảnh JPG (`frames/cXX/`, rất nhẹ) bằng `code/cut_my_clips.py`, đẩy ảnh lên Drive/CVAT rồi **tự gán chính 2 clip của mình**. Riêng `c01`, `c02` (overlap) được Mem 1, 2, 3 gán độc lập trên 3 task CVAT riêng biệt để đo IAA.
 
 > **Quy tắc bất di bất dịch ở Round 1:** Khi gán **2 overlap clip (`c01`, `c02`)**, Mem 1, 2, 3 làm trên **3 task CVAT riêng biệt** (ví dụ `teamA_c01_ann1`, `ann2`, `ann3`) và **tuyệt đối không trao đổi với nhau** cho đến Task 5.
 
@@ -109,13 +108,13 @@ Tài liệu hướng dẫn chi tiết từng bước cho nhóm **5 người** th
 ### 10:35–11:05 (30′) · Task 3: Round 1 gán nhãn độc lập
 - **Mem 1, 2, 3 (Annotators):**
   1. Gán **2 overlap clip (`c01`, `c02`) trước** trên task riêng của mình (tuyệt đối không trao đổi).
-  2. Gán tiếp 2 clip riêng được giao (`c03–c08`).
+  2. Mem 2 tự gán tiếp `c03`, `c04`; Mem 3 tự gán tiếp `c05`, `c06`.
   3. Dùng **keyframe + nội suy (interpolation)** của CVAT, chỉ sửa frame lệch; đánh dấu `occluded` khi bị che; đổi `color` đèn đúng tại frame đổi thật (tránh flicker).
   4. Export định dạng **CVAT for video 1.1** vào `cvat_export/` theo mẫu `teamA_c01_ann1.xml` và tự kiểm tra bằng:
      ```bash
      python code/check_tracks.py --xml cvat_export/teamA_c01_ann1.xml
      ```
-- **Mem 4 (Reviewer) & Mem 5 (Guideline owner):** Gán xong 1 clip riêng của mình (`c09`, `c10`), sau đó **Mem 4** kiểm chéo các clip riêng đã xong của Mem 1–3 và ghi lỗi vào `qc2_sheet.csv`.
+- **Mem 4 (Reviewer) & Mem 5 (Guideline owner):** Tự gán xong 2 clip của mình (`Mem 4: c07, c08`; `Mem 5: c09, c10`), sau đó **Mem 4** kiểm chéo các clip riêng đã xong của Mem 2–3 và ghi lỗi vào `qc2_sheet.csv`.
 
 ---
 
