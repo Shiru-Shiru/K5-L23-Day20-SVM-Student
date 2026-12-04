@@ -10,11 +10,11 @@ Tài liệu hướng dẫn chi tiết từng bước cho nhóm **5 người** th
 
 | Thành viên | Vai trò (Round 1) | Clip tự cắt & tự gán (Task 0 & Task 3) | Tổng frame gán (Round 1) | Nhiệm vụ xuyên suốt |
 | :--- | :--- | :--- | :--- | :--- |
-| **Mem 1** | **Annotator 1 + Data Lead** | Tự cắt & gán `c01`, `c02` (**2 overlap clip**) | **40 frame** (+ Data Lead) | Điều phối Task 0: tự cắt `c01–c02`, gom `submissions/sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`), chạy `check_dataset.py`, tạo task CVAT cho cả nhóm, giải trình nguồn với coach lúc 10:05. |
-| **Mem 2** | **Annotator 2** | Tự cắt & tự gán `c03`, `c04` + gán overlap `c01`, `c02` | **80 frame** | Tự cắt & gán `c03–c04` trên máy mình; hỗ trợ tải video Creative Commons (nếu thiếu); gán độc lập `c01–c02`; ghi edge case. |
-| **Mem 3** | **Annotator 3** | Tự cắt & tự gán `c05`, `c06` + gán overlap `c01`, `c02` | **80 frame** | Tự cắt & gán `c05–c06` trên máy mình; chạy pre-label thử nghiệm ở Task 2; gán độc lập `c01–c02`; ghi edge case. |
-| **Mem 4** | **Reviewer / QA** | Tự cắt & tự gán `c07`, `c08` | **40 frame** (+ QA) | Tự cắt & tự gán `c07–c08`; kiểm chéo clip riêng của Mem 2–3 (ghi `submissions/qc2_sheet.csv`); tổng hợp & chốt **team-gold** cho `c01`, `c02`. |
-| **Mem 5** | **Guideline Owner** | Tự cắt & tự gán `c09`, `c10` | **40 frame** (+ Guideline) | Tự cắt & tự gán `c09–c10`; soạn `guideline_v0.md` (1 trang), giữ `submissions/edge_cases.csv`, gửi Google Form đề xuất, cập nhật `guideline_v1.md` + `changelog.md`, quản lý Drive & Sheet nhóm. |
+| **Nguyễn Hồng Sơn** | **Annotator 1 + Data Lead** | Tự cắt & gán `c01`, `c02` (**2 overlap clip**) | **40 frame** (+ Data Lead) | Điều phối Task 0: tự cắt `c01–c02`, gom `submissions/sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`), chạy `check_dataset.py`, tạo task CVAT cho cả nhóm, giải trình nguồn với coach lúc 10:05. |
+| **Vũ Minh Châu** | **Annotator 2** | Tự cắt & tự gán `c03`, `c04` + gán overlap `c01`, `c02` | **80 frame** | Tự cắt & gán `c03–c04` trên máy mình; hỗ trợ tải video Creative Commons (nếu thiếu); gán độc lập `c01–c02`; ghi edge case. |
+| **Nguyễn Mạnh Dũng** | **Annotator 3** | Tự cắt & tự gán `c05`, `c06` + gán overlap `c01`, `c02` | **80 frame** | Tự cắt & gán `c05–c06` trên máy mình; chạy pre-label thử nghiệm ở Task 2; gán độc lập `c01–c02`; ghi edge case. |
+| **Phạm Hoàng Minh** | **Reviewer / QA** | Tự cắt & tự gán `c07`, `c08` | **40 frame** (+ QA) | Tự cắt & tự gán `c07–c08`; kiểm chéo clip riêng của Mem 2–3 (ghi `submissions/qc2_sheet.csv`); tổng hợp & chốt **team-gold** cho `c01`, `c02`. |
+| **Hoàng Bá Đạt** | **Guideline Owner** | Tự cắt & tự gán `c09`, `c10` | **40 frame** (+ Guideline) | Tự cắt & tự gán `c09–c10`; soạn `guideline_v0.md` (1 trang), giữ `submissions/edge_cases.csv`, gửi Google Form đề xuất, cập nhật `guideline_v1.md` + `changelog.md`, quản lý Drive & Sheet nhóm. |
 
 > **Ưu điểm của cách chia này:** **Không ai phải gửi file video gốc (`raw/*.mp4`) cho nhau.** Mỗi người giữ 2 video trên máy mình, tự cắt ra 2 thư mục ảnh JPG (`frames/cXX/`, rất nhẹ) bằng `code/cut_my_clips.py`, đẩy ảnh lên Drive/CVAT rồi **tự gán chính 2 clip của mình**. Riêng `c01`, `c02` (overlap) được Mem 1, 2, 3 gán độc lập trên 3 task CVAT riêng biệt để đo IAA.
 
