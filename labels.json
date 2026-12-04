@@ -1,0 +1,63 @@
+[
+  {
+    "name": "traffic_light",
+    "color": "#ffff00",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "color",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": ["red", "yellow", "green", "off", "unknown"]
+      }
+    ]
+  },
+  {
+    "name": "traffic_sign",
+    "color": "#0080ff",
+    "type": "rectangle",
+    "attributes": [
+      {
+        "name": "group",
+        "mutable": false,
+        "input_type": "select",
+        "default_value": "unknown",
+        "values": ["cam", "nguy_hiem", "hieu_lenh", "chi_dan", "phu", "unknown"]
+      }
+    ]
+  },
+  {
+    "name": "crosswalk",
+    "color": "#ff00ff",
+    "type": "polygon",
+    "attributes": []
+  },
+  {
+    "name": "stop_line",
+    "color": "#00ffff",
+    "type": "polyline",
+    "attributes": []
+  },
+  {
+    "name": "lane",
+    "color": "#ff0000",
+    "type": "polyline",
+    "attributes": [
+      {
+        "name": "style",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "solid",
+        "values": ["solid", "dashed", "double_solid", "double_dashed", "unknown"]
+      },
+      {
+        "name": "color",
+        "mutable": true,
+        "input_type": "select",
+        "default_value": "white",
+        "values": ["white", "yellow", "unknown"]
+      }
+    ]
+  }
+]
