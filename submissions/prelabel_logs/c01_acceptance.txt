@@ -1,0 +1,7 @@
+=== Pre-label Acceptance Report ===
+Pre-label tracks : 5
+Edited tracks    : 2
+  Accept (giu)   : 0
+  Edit (sua)     : 0
+  Delete (xoa)   : 5
+  Missed (bo sot): 2

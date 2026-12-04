@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "basis": "Team decisions confirmed by NguyenManhDung; changes to local submission XML only, not imported to CVAT.",
+  "changes": [
+    {
+      "file": "submissions\\cvat_export\\label_c09.xml",
+      "action": "EC-05: remove distant traffic_light track 3 (f4-f19), per team decision.",
+      "before_sha256": "65a1a72c21cc08b56f41a46d6aaff748228c1860c26b0070ac1b0aef3ddda616",
+      "after_sha256": "f33b8a2dc4ea332c85488b45ea245c75bc739489d9572f888775fc28f860b1eb"
+    },
+    {
+      "file": "submissions\\cvat_export\\label_c10.xml",
+      "action": "EC-06: right-side lane track 2 ends at f6 with outside=1; no visible observations after f5.",
+      "before_sha256": "39a409982f75a6ac7001eb48caf23f5fcba61325ad91cafe6c04b07dbbbc749a",
+      "after_sha256": "ec940a59dbd4fc8fbf12b74ce4ce133294bb640a36e280815f3ae2def17ec29e"
+    }
+  ]
+}

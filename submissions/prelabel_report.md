@@ -22,3 +22,7 @@
 ## Quyết định cho Round 1
 - **Không sử dụng pre-label tự động** cho Round 1 (vì tỉ lệ Accept = 0%, Delete = 100%, sửa pre-label tốn thời gian hơn gán mới).
 - Chuyển sang **gán tay trực tiếp trên CVAT** bằng chế độ **Track + nội suy (interpolation)** theo đúng `submissions/guideline_v0.md` và `labels.json`.
+
+## Khôi phục và kiểm chứng ngày 04/12/2026
+
+Hai XML pre-label được khôi phục nguyên byte từ commit `907a983`. Đã chạy lại `code/prelabel_acceptance.py` so với Round 1 của Sơn: c01 Accept/Edit/Delete/Missed = 0/0/5/2; c02 = 0/0/7/3. Log tái tính và SHA256 ở `prelabel_logs/`. Đây là phép đối chiếu XML, không phải chạy lại model; không có log inference gốc. Các track không ghép được không đủ để kết luận mọi đối tượng đều là nhận diện giả. Tổng 12 track pre-label, thấp hơn yêu cầu kiểm 10 track trên một clip.

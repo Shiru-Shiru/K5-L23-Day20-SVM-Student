@@ -1,0 +1,18 @@
+File: preview01.mp4
+URL: https://www.youtube.com/watch?v=6JuxWcAf-wM
+Title: Driving Hanoi 4K - Sunny Winter Drive - Vietnam
+Author: Vietnam Silent Routes
+License: Creative Commons Attribution license (reuse allowed)
+License verification: Manual check required
+Requested start: 00:04:45
+Requested end: 00:06:45
+
+File: preview02.mp4
+URL: https://www.youtube.com/watch?v=YQl9c5gCjhg
+Title: Driving Hanoi 4K - Night Drive - Vietnam
+Author: Vietnam Silent Routes
+License: Creative Commons Attribution license (reuse allowed)
+License verification: Manual check required
+Requested start: 00:13:30
+Requested end: 00:15:30
+

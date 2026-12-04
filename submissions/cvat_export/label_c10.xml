@@ -300,61 +300,9 @@ unknown</values>
       <attribute name="style">solid</attribute>
       <attribute name="color">white</attribute>
     </polyline>
-    <polyline frame="6" keyframe="1" outside="0" occluded="0" points="730.67,454.76;833.48,475.82;895.85,489.20" z_order="0">
+    <polyline frame="6" keyframe="1" outside="1" occluded="0" points="730.67,454.76;833.48,475.82;895.85,489.20" z_order="0">
       <attribute name="style">solid</attribute>
       <attribute name="color">white</attribute>
     </polyline>
-    <polyline frame="7" keyframe="1" outside="0" occluded="0" points="729.67,454.62;826.00,474.56;887.26,487.65" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="8" keyframe="1" outside="0" occluded="0" points="728.56,454.43;818.59,473.30;878.62,486.10" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="9" keyframe="1" outside="0" occluded="0" points="727.33,454.21;811.23,472.04;869.93,484.54" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="10" keyframe="1" outside="0" occluded="0" points="725.97,453.93;803.93,470.78;861.24,482.99" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="11" keyframe="1" outside="0" occluded="0" points="724.49,453.61;796.70,469.53;852.55,481.45" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="12" keyframe="1" outside="0" occluded="0" points="722.89,453.25;789.52,468.28;843.91,479.92" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="13" keyframe="1" outside="0" occluded="0" points="721.18,452.84;782.41,467.04;835.33,478.41" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="14" keyframe="1" outside="0" occluded="0" points="719.36,452.40;775.35,465.80;826.82,476.92" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="15" keyframe="1" outside="0" occluded="0" points="717.44,451.92;768.33,464.56;818.42,475.45" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="16" keyframe="1" outside="0" occluded="0" points="715.45,451.42;761.36,463.33;810.14,474.00" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="17" keyframe="1" outside="0" occluded="0" points="713.40,450.89;754.41,462.10;801.98,472.59" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="18" keyframe="1" outside="0" occluded="0" points="711.31,450.35;747.49,460.87;793.96,471.19" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-    <polyline frame="19" keyframe="1" outside="0" occluded="0" points="709.20,449.80;740.58,459.64;786.07,469.83" z_order="0">
-      <attribute name="style">solid</attribute>
-      <attribute name="color">white</attribute>
-    </polyline>
-  </track>
+    </track>
 </annotations>

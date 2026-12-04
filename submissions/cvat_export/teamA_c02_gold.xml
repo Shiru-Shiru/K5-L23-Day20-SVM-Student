@@ -10,7 +10,7 @@
       <overlap>0</overlap>
       <bugtracker></bugtracker>
       <created>2026-12-04 09:33:50.863344+00:00</created>
-      <updated>2026-12-04 10:07:36.476456+00:00</updated>
+      <updated>2026-12-04 14:44:56.087546+00:00</updated>
       <subset>default</subset>
       <start_frame>0</start_frame>
       <stop_frame>19</stop_frame>
@@ -112,7 +112,7 @@ unknown</values>
         </label>
       </labels>
     </task>
-    <dumped>2026-12-04 10:08:02.473621+00:00</dumped>
+    <dumped>2026-12-04 14:45:46.803001+00:00</dumped>
   </meta>
   <track id="0" label="traffic_sign" source="manual">
     <box frame="0" keyframe="1" outside="0" occluded="0" xtl="771.04" ytl="389.84" xbr="796.08" ybr="417.19" z_order="0">
@@ -160,36 +160,36 @@ unknown</values>
   </track>
   <track id="1" label="lane" source="manual">
     <polyline frame="0" keyframe="1" outside="0" occluded="0" points="616.29,530.63;605.20,567.59;574.71,660.00;557.17,720.00" z_order="0">
-      <attribute name="style">solid</attribute>
       <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="1" keyframe="0" outside="0" occluded="0" points="608.45,521.36;595.05,560.20;568.25,637.35;549.78,703.85" z_order="0">
-      <attribute name="style">solid</attribute>
       <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="2" keyframe="1" outside="0" occluded="0" points="600.60,512.10;584.90,552.80;561.80,614.70;542.40,687.70" z_order="0">
-      <attribute name="style">solid</attribute>
+      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
     </polyline>
     <polyline frame="3" keyframe="0" outside="0" occluded="0" points="588.50,512.80;574.20,551.40;555.25,610.20;539.65,670.80" z_order="0">
-      <attribute name="style">solid</attribute>
+      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
     </polyline>
     <polyline frame="4" keyframe="1" outside="0" occluded="0" points="576.40,513.50;563.50,550.00;548.70,605.70;536.90,653.90" z_order="0">
-      <attribute name="style">solid</attribute>
+      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
     </polyline>
     <polyline frame="5" keyframe="0" outside="0" occluded="0" points="565.05,528.90;554.85,558.85;544.65,596.85;535.55,631.35" z_order="0">
-      <attribute name="style">solid</attribute>
+      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
     </polyline>
     <polyline frame="6" keyframe="1" outside="0" occluded="0" points="553.70,544.30;546.20,567.70;540.60,588.00;534.20,608.80" z_order="0">
-      <attribute name="style">solid</attribute>
+      <attribute name="style">dashed</attribute>
       <attribute name="color">white</attribute>
     </polyline>
     <polyline frame="7" keyframe="1" outside="0" occluded="0" points="546.60,553.80;540.20,570.10;536.70,584.60;532.30,607.10" z_order="0">
-      <attribute name="style">solid</attribute>
       <attribute name="color">white</attribute>
+      <attribute name="style">dashed</attribute>
     </polyline>
     <polyline frame="8" keyframe="1" outside="1" occluded="0" points="553.70,544.30;546.20,567.70;540.60,588.00;534.20,608.80" z_order="0">
       <attribute name="style">solid</attribute>

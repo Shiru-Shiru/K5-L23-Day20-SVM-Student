@@ -1,0 +1,98 @@
+{
+  "inputs_sha256": {
+    "submissions\\cvat_export\\c01_NguyenHongSon_v1.xml": "462e04d8353139ba7a6a55defec21fa56d61d275eecb5951315c4027fad2a130",
+    "submissions\\cvat_export\\c01_VuMinhChau.xml": "a2aa167006843c5d25a3519f7406bd31e28351446628a4e5a2ddfc309b366fa6",
+    "submissions\\cvat_export\\NhomS_c01_NguyenManhDung_v1.xml": "000fd2ab79f69ea5d85edeb2d9b0bd6c33cbda09b05ab331d4ecf3bdfa23d879",
+    "submissions\\cvat_export\\c02_NguyenHongSon_v1.xml": "234923e3ec0c1b6006524a48264fe7cbbbeb24e7c9e34280a58440a23fdb6b30",
+    "submissions\\cvat_export\\c02_VuMinhChau.xml": "46cdc6ad0a06c350b711fc34d96c8a7305d3cd114a737289d0c0a96633668c4a",
+    "submissions\\cvat_export\\NhomS_c02_NguyenManhDung_v1.xml": "7d0d5bd7c79348b5e47a3f4e5cfb42d0839fcbe5ba1e9cf55089288276ef76cf"
+  },
+  "results": [
+    {
+      "clip": "c01",
+      "pair": "Son-Chau",
+      "overall_f1": 0.037037037037037035,
+      "cls_f1": {
+        "lane": 0.037037037037037035
+      },
+      "mean_poly_px": 13.84016977934607,
+      "kappas": {
+        "color": 1.0,
+        "style": 1.0
+      },
+      "id_switches": 0
+    },
+    {
+      "clip": "c01",
+      "pair": "Son-Dung",
+      "overall_f1": 0.2166666666666667,
+      "cls_f1": {
+        "lane": 0.2166666666666667
+      },
+      "mean_poly_px": 10.356967455098994,
+      "kappas": {
+        "color": 1.0,
+        "style": 1.0
+      },
+      "id_switches": 0
+    },
+    {
+      "clip": "c01",
+      "pair": "Chau-Dung",
+      "overall_f1": 0.012195121951219513,
+      "cls_f1": {
+        "lane": 0.012195121951219513
+      },
+      "mean_poly_px": 14.775163221080504,
+      "kappas": {
+        "color": 1.0,
+        "style": 1.0
+      },
+      "id_switches": 0
+    },
+    {
+      "clip": "c02",
+      "pair": "Son-Chau",
+      "overall_f1": 0.6095238095238097,
+      "cls_f1": {
+        "lane": 0.0,
+        "traffic_sign": 0.9696969696969697
+      },
+      "mean_poly_px": 0.0,
+      "kappas": {
+        "group": 0.0
+      },
+      "id_switches": 0
+    },
+    {
+      "clip": "c02",
+      "pair": "Son-Dung",
+      "overall_f1": 0.6095238095238097,
+      "cls_f1": {
+        "lane": 0.0,
+        "traffic_sign": 0.9696969696969697
+      },
+      "mean_poly_px": 0.0,
+      "kappas": {
+        "group": 0.0
+      },
+      "id_switches": 0
+    },
+    {
+      "clip": "c02",
+      "pair": "Chau-Dung",
+      "overall_f1": 1.0,
+      "cls_f1": {
+        "lane": 1.0,
+        "traffic_sign": 1.0
+      },
+      "mean_poly_px": 0.0,
+      "kappas": {
+        "color": 1.0,
+        "style": 1.0,
+        "group": 1.0
+      },
+      "id_switches": 0
+    }
+  ]
+}

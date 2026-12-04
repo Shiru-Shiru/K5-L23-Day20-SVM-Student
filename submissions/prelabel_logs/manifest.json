@@ -1,0 +1,10 @@
+{
+  "restored_from_commit": "907a983",
+  "note": "Recomputed from restored XML; not a new model inference run.",
+  "inputs_sha256": {
+    "submissions/cvat_export/prelabel_c01.xml": "a7eac38ed3bc13fe20f1fecf894abe5f4555cd7210822cc0924301325827408e",
+    "submissions/cvat_export/c01_NguyenHongSon.xml": "9a872f8b33bbad202bccee366e5299ec5dd815349ca457d5307c58df85a233c4",
+    "submissions/cvat_export/prelabel_c02.xml": "458670ac576b563455976f1caacd3ccbd479a8e86d36f7680dbb0b9d49137ce7",
+    "submissions/cvat_export/c02_NguyenHongSon.xml": "1a960e49185a1d7765c9b88d9f334aa1071cd7d608ac55c97ec7ae57bd4f5520"
+  }
+}
