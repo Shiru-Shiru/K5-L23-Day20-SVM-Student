@@ -1,6 +1,6 @@
 # Walkthrough Thực Hành Lab Ngày 20 (Nhóm 5 Thành Viên)
 
-Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện trọn vẹn quy trình **Xưởng nhãn video Road/SVM** (09:30–13:00, 210 phút), bám sát repo `K5-L23-Day20-SVM-Student`.
+Tài liệu hướng dẫn chi tiết từng bước cho nhóm **5 người** thực hiện trọn vẹn quy trình **Xưởng nhãn video Road/SVM** (09:30–13:00, 210 phút), bám sát repo `K5-L23-Day20-SVM-Student`.
 
 ---
 
@@ -8,39 +8,44 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 
 ### A. Phân vai Round 1 (Kickoff → Task 5)
 
-| Thành viên | Vai trò (Round 1) | Clip phụ trách | Nhiệm vụ xuyên suốt |
-| :--- | :--- | :--- | :--- |
-| **Mem 1** | **Annotator 1 + Data Lead** | `c01`, `c02` (overlap) + `c03`, `c04` (riêng) = **80 frame** | Điều phối Task 0: tự cắt `c01–c02`, giữ `sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`) & chạy `check_dataset.py`, tạo task CVAT, giải trình nguồn với coach lúc 10:05. Gán độc lập 4 clip. |
-| **Mem 2** | **Annotator 2** | `c01`, `c02` (overlap) + `c05`, `c06` (riêng) = **80 frame** | Hỗ trợ lọc/tải video Creative Commons (nếu thiếu) ở Task 0; gán độc lập 4 clip; ghi nhận edge case. |
-| **Mem 3** | **Annotator 3** | `c01`, `c02` (overlap) + `c07`, `c08` (riêng) = **80 frame** | Hỗ trợ kiểm tra chất lượng frame & chạy pre-label thử nghiệm ở Task 2; gán độc lập 4 clip; ghi nhận edge case. |
-| **Mem 4** | **Reviewer / QA** | `c09` (riêng) = **20 frame** | Gán `c09`; kiểm chéo clip riêng của các Annotator (ghi mã lỗi QC); chốt **team-gold** cho `c01`, `c02`; chủ trì kiểm mẫu ≥ 60 nhãn & `QCD-25…27` ở Task 6. |
-| **Mem 5** | **Guideline Owner** | `c10` (riêng) = **20 frame** | Gán `c10`; soạn `guideline_v0.md` (1 trang), quản lý `edge_cases.csv`, gửi Google Form đề xuất, cập nhật `guideline_v1.md` + `changelog.md`, quản lý thư mục Drive & Sheet nhóm. |
+| Thành viên | Vai trò (Round 1) | Clip tự cắt (Task 0) | Clip gán nhãn (Task 3) | Nhiệm vụ xuyên suốt |
+| :--- | :--- | :--- | :--- | :--- |
+| **Mem 1** | **Annotator 1 + Data Lead** | `c01`, `c02` (**2 clip** = 40 frame) | `c01`, `c02` (overlap) + `c03`, `c04` (riêng) = **80 frame** | Điều phối Task 0: tự cắt `c01–c02`, gom `sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`), chạy `check_dataset.py`, tạo task CVAT, giải trình nguồn với coach lúc 10:05. Gán độc lập 4 clip. |
+| **Mem 2** | **Annotator 2** | `c03`, `c04` (**2 clip** = 40 frame) | `c01`, `c02` (overlap) + `c05`, `c06` (riêng) = **80 frame** | Tự cắt `c03–c04`; hỗ trợ tìm/tải video Creative Commons (nếu thiếu); gán độc lập 4 clip; ghi nhận edge case. |
+| **Mem 3** | **Annotator 3** | `c05`, `c06` (**2 clip** = 40 frame) | `c01`, `c02` (overlap) + `c07`, `c08` (riêng) = **80 frame** | Tự cắt `c05–c06`; chạy pre-label thử nghiệm ở Task 2; gán độc lập 4 clip; ghi nhận edge case. |
+| **Mem 4** | **Reviewer / QA** | `c07`, `c08` (**2 clip** = 40 frame) | `c09` (riêng) = **20 frame** | Tự cắt `c07–c08`; gán `c09`; kiểm chéo clip riêng của Mem 1–3 (ghi lỗi vào `qc2_sheet.csv`); tổng hợp & chốt **team-gold** cho `c01`, `c02`. |
+| **Mem 5** | **Guideline Owner** | `c09`, `c10` (**2 clip** = 40 frame) | `c10` (riêng) = **20 frame** | Tự cắt `c09–c10`; gán `c10`; soạn `guideline_v0.md` (1 trang), giữ `edge_cases.csv`, gửi Google Form đề xuất, cập nhật `guideline_v1.md` + `changelog.md`, quản lý Drive & Sheet nhóm. |
 
-> **Quy tắc bất di bất dịch:** Khi gán **2 overlap clip (`c01`, `c02`)** ở Round 1, Mem 1, 2, 3 làm trên **3 task CVAT riêng biệt** (ví dụ `teamA_c01_ann1`, `ann2`, `ann3`) và **tuyệt đối không trao đổi với nhau** cho đến Task 5.
+> **Vì sao ở Task 0 ai cũng cắt 2 clip, nhưng ở Task 3 Mem 4 & Mem 5 chỉ gán 1 clip riêng?**
+> Theo đúng quy định đề bài, nhóm 5 người có 2 overlap clip (`c01`, `c02`) + 8 clip riêng (`c03`–`c10`). 3 Annotator gán 6 clip riêng (`3 × 2`), còn **Reviewer** và **Guideline Owner** chỉ gán mỗi người 1 clip riêng để dành thời gian làm công việc kiểm chéo QA, chốt `team-gold`, viết guideline và nộp form.
+
+> **Quy tắc bất di bất dịch ở Round 1:** Khi gán **2 overlap clip (`c01`, `c02`)**, Mem 1, 2, 3 làm trên **3 task CVAT riêng biệt** (ví dụ `teamA_c01_ann1`, `ann2`, `ann3`) và **tuyệt đối không trao đổi với nhau** cho đến Task 5.
 
 ### B. Đổi vai ở Round 2 (Task 6)
 Để mọi thành viên nhìn dữ liệu từ góc độ khác:
-- **Mem 2** → chuyển sang làm **Reviewer** (adjudicate `team-gold` sau cập nhật v1, chạy `gold_compare.py` & kiểm mẫu QA).
-- **Mem 3** → chuyển sang làm **Guideline Owner** (rà soát `changelog.md`, chốt `decision.md`, hoàn thiện slide).
-- **Mem 1, Mem 4, Mem 5** → đảm nhận việc sửa lại các track bị ảnh hưởng trên `c01`, `c02` theo `guideline_v1.md` và hoàn tất kiểm tra chéo.
+- **Mem 2** → chuyển sang làm **Reviewer** (adjudicate `team-gold` sau cập nhật v1, chạy `gold_compare.py` & kiểm mẫu ≥ 60 nhãn + `QCD-25…27`).
+- **Mem 3** → chuyển sang làm **Guideline Owner** (rà soát `changelog.md`, viết `decision.md`, hoàn thiện slide).
+- **Mem 1, Mem 4, Mem 5** → sửa lại các track bị ảnh hưởng trên `c01`, `c02` theo `guideline_v1.md` và hoàn tất kiểm tra chéo.
 
 ---
 
 ## 2. Chuẩn bị trước buổi học (Ở nhà)
 1. **Mỗi thành viên mang sẵn ≥ 2 video giao thông VN** đạt chuẩn:
-   - Tự quay (**người quay không phải người lái**, kẹp giá cố định, quay ngang ≥ 720p), hoặc camera hành trình của người thân (có đồng ý dùng nội bộ), hoặc link YouTube giấy phép **Creative Commons**.
+   - **Nguồn hợp lệ:** Tự quay (**người quay không phải người lái**, kẹp giá cố định, quay ngang ≥ 720p), hoặc camera hành trình của người thân (có đồng ý dùng nội bộ), hoặc link YouTube có giấy phép **Creative Commons** (`CC BY`).
+   - **Loại bỏ ngay nếu:** Quay dọc, tua nhanh, cầm tay rung mạnh, chữ/logo che > 10% khung hình, cảnh tai nạn, video Standard YouTube License, TikTok/Facebook reup không rõ chủ.
    - Ghi sẵn thông tin nguồn (ai quay, ngày, quận/tỉnh, hoặc URL + giấy phép).
 2. Cài sẵn `ffmpeg` (kiểm tra `ffmpeg -version`) và `yt-dlp` (nếu tải video CC).
-3. Test đăng nhập CVAT của lớp và thư mục Google Drive của nhóm.
+3. Clone sẵn repo nhóm và test chạy `python code/test_examples.py` (phải ra `[PASS]` cả 3 test).
+4. Test đăng nhập CVAT của lớp và thư mục Google Drive của nhóm.
 
 ---
 
 ## 3. Quy trình chi tiết từng giai đoạn (09:30–13:00)
 
 ### 09:30–09:40 (10′) · Kickoff
-- **Cả nhóm:** Chốt 5 vai như bảng trên; đặt tên nhóm (ví dụ `teamA`).
-- **Mem 1 (Data lead):** Mở `sources.csv` và thư mục `raw/` để chuẩn bị gom video.
-- **Coach:** Xem nhanh video mỗi người mang theo (loại ngay video quay dọc hoặc quay khi đang lái xe).
+- **Cả nhóm:** Chốt 5 vai như bảng 1A; đặt tên nhóm (ví dụ `teamA`).
+- **Mem 1 (Data lead):** Mở `sources.csv` và thư mục `raw/` để điều phối.
+- **Coach:** Xem nhanh video mỗi người mang theo (loại ngay video quay dọc hoặc quay khi đang lái xe — vi phạm bị **0/10đ** thu thập).
 
 ---
 
@@ -48,66 +53,69 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 > **Mốc chốt sổ 10:05:** Coach kiểm tra trực tiếp `sources.csv` và `frames/`. Đủ ≥ 8 clip hợp lệ được làm tiếp; dưới 8 clip phải nhận gói dự phòng (tối đa 3/10 điểm phần thu thập).
 
 - **Phút 0–7 (Gom & lọc):**
-  - Cả nhóm chép video đạt chuẩn vào `raw/` (`v01.mp4`…`v10.mp4`).
+  - Mỗi người chép 2 video đạt chuẩn của mình vào `raw/` (`v01.mp4`…`v10.mp4`).
   - Nếu thiếu video hoặc thiếu loại cảnh, **Mem 2** tải bổ sung video Creative Commons bằng `yt-dlp` (ghi nguồn vào `sources.csv` **trước** khi tải):
     ```bash
     yt-dlp -f "bv*[height<=1080]" -o raw/v07.mp4 "<URL>"
     ```
 - **Phút 7–13 (Chọn đoạn & phủ đủ 4 loại cảnh):**
-  - **Mem 1 + Mem 3** chọn mỗi video **1 đoạn 4 giây** rõ mặt đường, đảm bảo 10 clip có đủ: ≥ 2 giao lộ có đèn, ≥ 2 đường vạch rõ, ≥ 2 hẻm/vạch mờ/không vạch, ≥ 2 đoạn nhiều biển báo.
-  - Chọn **2 clip khó nhất** (≥ 1 giao lộ có đèn, ≥ 1 đoạn vạch mờ hoặc xe máy che nhiều) làm `c01`, `c02` (`overlap = yes`).
+  - Cả nhóm rà soát để 10 clip (mỗi clip 4 giây) phủ đủ **4 loại cảnh bắt buộc**: `≥ 2` giao lộ có đèn, `≥ 2` đường vạch rõ, `≥ 2` hẻm/vạch mờ/không vạch, `≥ 2` đoạn nhiều biển báo (khuyến khích `≥ 1` clip đêm/mưa).
+  - Chọn **2 clip khó nhất** (`≥ 1` giao lộ có đèn, `≥ 1` đoạn vạch mờ hoặc xe máy che nhiều) làm `c01`, `c02` (`overlap = yes` trong `sources.csv`).
 - **Phút 13–20 (Mỗi người tự hoàn thành trọn vẹn 2 clip của mình rồi mới đi tiếp):**
-  - **Nguyên tắc:** Không dồn việc cho Data lead. **Từng thành viên (5/5 người) phải tự làm xong 2 clip của mình** (chọn đoạn 4s → chạy `cut_my_clips.py` xuất 20 frame/clip → điền đủ 2 dòng của mình vào `sources.csv` → tự kiểm tra không mờ/chói/trùng frame):
+  - **Nguyên tắc:** Không dồn việc cho Data lead. **Từng thành viên (5/5 người) phải tự làm xong 2 clip của mình** (chọn đoạn 4s → chạy `cut_my_clips.py` xuất 20 frame/clip rộng 1280 px → điền đủ 2 dòng của mình vào `sources.csv` → tự kiểm tra không mờ/chói/trùng frame):
     - **Mem 1:** `c01`, `c02`
     - **Mem 2:** `c03`, `c04`
     - **Mem 3:** `c05`, `c06`
     - **Mem 4:** `c07`, `c08`
     - **Mem 5:** `c09`, `c10`
     ```bash
-    # Ví dụ Mem 2 tự cắt c03 và c04 (hoặc dùng --video raw/v03.mp4 --clip c03 --start 00:01:23)
+    # Cách 1 (đã điền sources.csv):
     python code/cut_my_clips.py --clips c03 c04 --team teamA
+
+    # Cách 2 (cắt trực tiếp từ file video trên máy):
+    python code/cut_my_clips.py --video raw/v03.mp4 --clip c03 --start 00:01:23 --team teamA
     ```
   - **Điều kiện qua bước (bắt buộc):** Chỉ sau khi **cả 5 người đều hoàn thành đủ 2 clip** (tổng 10 clip = 200 frame) và cập nhật `sources.csv`, **Mem 1 (Data lead)** mới ghép `contact_sheet.jpg` và chạy kiểm tra tổng:
     ```bash
     python code/make_clips.py --contact-sheet-only --out-dir frames --contact-sheet contact_sheet.jpg
     python code/check_dataset.py --sources sources.csv --frames-dir frames
     ```
-  - Khi `check_dataset.py` báo `[PASS]` và cả nhóm duyệt nhanh `contact_sheet.jpg` xong mới chuyển sang **Task 1**.
+  - Khi `check_dataset.py` báo `[PASS]` (đạt `QCD-25` & `QCD-27`) và cả nhóm duyệt nhanh `contact_sheet.jpg` xong mới chuyển sang bước tạo task CVAT.
 - **Phút 20–25 (Tạo task CVAT):**
-  - **Mem 1** tạo 1 task CVAT cho mỗi clip riêng (`c03`–`c10`), và **3 task riêng biệt** cho mỗi overlap clip (`teamA_c01_ann1`, `ann2`, `ann3`; tương tự `c02`).
+  - **Mem 1** tạo 1 task CVAT cho mỗi clip riêng (`c03`–`c10`), và **3 task riêng biệt** cho mỗi overlap clip (`teamA_c01_ann1`, `teamA_c01_ann2`, `teamA_c01_ann3`; tương tự `c02`).
 
 ---
 
 ### 10:05–10:20 (15′) · Task 1: Viết Guideline v0
-- **Cả nhóm (5′):** Xem `contact_sheet.jpg`, liệt kê các phần tử đường và thống nhất chọn **4–5 lớp cốt lõi** từ Road v2.0 (ghi rõ lý do).
+- **Cả nhóm (5′):** Xem `contact_sheet.jpg`, liệt kê các phần tử đường xuất hiện và thống nhất chọn **4–5 lớp cốt lõi** từ Road v2.0 (`lane`, `road_curb`, `crosswalk`, `drivable`, `traffic_light`, `traffic_sign`, `stop_line`, `road_arrow`, `road_text`). **Không gán** xe máy, ô tô, người đi bộ.
 - **Mem 5 (Guideline owner):** Soạn `guideline_v0.md` (gói gọn 1 trang) gồm:
-  - Lớp đã chọn & thuộc tính bắt buộc (`color`, `group`…).
-  - 5 quy tắc video: giữ ID, xử lý bị xe máy che (`occluded`), kết thúc track, mở track mới, đổi thuộc tính theo thời gian.
+  - Lớp đã chọn, lý do chọn & thuộc tính bắt buộc (`color`, `group`…).
+  - 5 quy tắc video: giữ ID thế nào, xử lý khi bị xe máy che (`occluded`), khi nào kết thúc track, khi nào mở track mới, đổi thuộc tính theo thời gian ra sao.
   - **Vùng không gán:** chữ giờ, tốc độ, GPS in trên hình, nắp capo, vết bẩn trên kính.
 - **Mem 1, 2, 3, 4:** Mỗi người gán thử 1 frame khó trên CVAT theo v0; ghi ít nhất **3 dòng** còn phân vân vào `edge_cases.csv`.
 
 ---
 
 ### 10:20–10:35 (15′) · Task 2: Chọn và đánh giá Pre-label
-- **Mem 3 + Mem 1:** Chọn 1 model pre-label chạy trên **1 clip riêng có giao lộ** (20 frame), import vào CVAT. Nếu model không chạy được, đổi sang model nhẹ hơn chạy được trên CPU (ví dụ YOLO bản nhỏ nhất) hoặc gán tay clip đó và ghi rõ trong báo cáo.
+- **Mem 3 + Mem 1:** Chọn 1 model pre-label chạy trên **1 clip riêng có giao lộ** (20 frame), import vào CVAT. Nếu model nặng không chạy được (thiếu GPU/thư viện), đổi sang model nhẹ chạy trên CPU (như YOLO bản nhỏ nhất) hoặc gán tay clip đó và ghi rõ trong `prelabel_report.md`.
 - **Cả nhóm:** Review **10 track đầu tiên**, sửa xong export XML và chạy:
   ```bash
   python code/prelabel_acceptance.py --prelabel cvat_export/prelabel.xml --edited cvat_export/edited.xml --limit 10
   ```
-- **Mem 5:** Ghi kết quả giữ / sửa / xoá / bỏ sót, số ID switch trước khi sửa và **3 chỗ model bỏ sót trên cảnh Việt Nam** vào `prelabel_report.md`. Chốt dùng model hay gán tay cho Round 1.
+- **Mem 5:** Điền `prelabel_report.md` gồm: model đã dùng, số lượng & tỉ lệ giữ / sửa / xoá / bỏ sót, số ID switch trước khi sửa và **3 chỗ model bỏ sót trên cảnh Việt Nam**. Chốt phương án dùng pre-label hay gán tay cho Round 1.
 
 ---
 
 ### 10:35–11:05 (30′) · Task 3: Round 1 gán nhãn độc lập
 - **Mem 1, 2, 3 (Annotators):**
-  1. Gán **2 overlap clip (`c01`, `c02`) trước** trên task riêng của mình (không trao đổi).
-  2. Gán tiếp 2 clip riêng được giao.
-  3. Dùng **keyframe + nội suy (interpolation)** của CVAT, chỉ sửa frame lệch; đánh dấu `occluded` khi bị che; đổi `color` đèn đúng tại frame đổi thật.
-  4. Export định dạng **CVAT for video 1.1** vào `cvat_export/` (ví dụ `teamA_c01_ann1.xml`) và tự kiểm bằng:
+  1. Gán **2 overlap clip (`c01`, `c02`) trước** trên task riêng của mình (tuyệt đối không trao đổi).
+  2. Gán tiếp 2 clip riêng được giao (`c03–c08`).
+  3. Dùng **keyframe + nội suy (interpolation)** của CVAT, chỉ sửa frame lệch; đánh dấu `occluded` khi bị che; đổi `color` đèn đúng tại frame đổi thật (tránh flicker).
+  4. Export định dạng **CVAT for video 1.1** vào `cvat_export/` theo mẫu `teamA_c01_ann1.xml` và tự kiểm tra bằng:
      ```bash
      python code/check_tracks.py --xml cvat_export/teamA_c01_ann1.xml
      ```
-- **Mem 4 (Reviewer) & Mem 5 (Guideline owner):** Gán xong clip riêng của mình (`c09`, `c10`), sau đó **Mem 4** kiểm chéo các clip riêng đã xong của Mem 1–3 và ghi lỗi vào `qc2_sheet.csv`.
+- **Mem 4 (Reviewer) & Mem 5 (Guideline owner):** Gán xong 1 clip riêng của mình (`c09`, `c10`), sau đó **Mem 4** kiểm chéo các clip riêng đã xong của Mem 1–3 và ghi lỗi vào `qc2_sheet.csv`.
 
 ---
 
@@ -117,8 +125,9 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
   python code/iaa_video.py --xmls cvat_export/teamA_c01_ann1.xml cvat_export/teamA_c01_ann2.xml cvat_export/teamA_c01_ann3.xml
   python code/iaa_video.py --xmls cvat_export/teamA_c02_ann1.xml cvat_export/teamA_c02_ann2.xml cvat_export/teamA_c02_ann3.xml
   ```
-- **Mem 5:** Điền số liệu v0 (F1, độ lệch polyline, Cohen's kappa, ID switch, flicker) vào tab *Bảng đồng thuận* trên Google Sheet lớp và `iaa_report.md`.
-- **Cả nhóm:** Chọn **3 điểm đồng thuận thấp nhất** làm đầu vào cho Task 5.
+- **Mem 5:** Điền số liệu v0 vào tab *Bảng đồng thuận* trên Google Sheet lớp (kèm loại cảnh của `c01`, `c02`) và `iaa_report.md`:
+  - **F1 theo lớp** (`IoU ≥ 0.5`), **độ lệch đường vạch** (đạt khi `≤ 5 px`), **Cohen's kappa** (`≥ 0.8` tốt, `< 0.6` cần sửa quy tắc), **ID switch**, **Flicker**.
+- **Cả nhóm:** Chọn **3 điểm đồng thuận thấp nhất** làm đầu vào cho Task 5. *(Lưu ý: nếu F1 > 0.95 bất thường do giữ nguyên pre-label không sửa, cần rà lại ngay).*
 
 ---
 
@@ -128,19 +137,19 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 
 ### 11:30–11:50 (20′) · Task 5: Triage bất đồng & Cập nhật Guideline
 - **Cả nhóm (8′ Triage):** Mở từng điểm bất đồng trên `c01`, `c02`, phân loại vào 4 nhóm:
-  - **(A)** Một người gán sai → nhắc rút kinh nghiệm, không đổi guideline.
-  - **(B)** Quy tắc mơ hồ → cần sửa guideline.
+  - **(A)** Một người gán sai → nhắc rút kinh nghiệm, **không** đổi guideline.
+  - **(B)** Quy tắc mơ hồ, đọc ra 2 cách → sửa guideline.
   - **(C)** Hình quá mờ/khó → quy ước "không gán" trong guideline.
   - **(D)** Lỗi dữ liệu (chữ in, chói nắng, kính bẩn, frame trùng) → ghi vào cột `note` của `sources.csv` và thêm vào vùng không gán (**không đổi clip** sau 10:05).
 - **Mem 5 + Mem 1:**
-  - Hoàn thiện `edge_cases.csv` (đủ **≥ 5 ca**).
-  - Nộp **≥ 3 Google Form** đề xuất sửa guideline (nhớ **làm mờ biển số xe, mặt người và che GPS** trên ảnh bằng chứng đính kèm).
-- **Coach duyệt live (8′):** Khi coach trả kết quả (`Approve / Reject / Need info`) trên Sheet, **Mem 5** cập nhật `guideline_v1.md` và ghi `changelog.md` (mỗi dòng trỏ đúng mã `cr_id`).
+  - Hoàn thiện `edge_cases.csv` (đủ **≥ 5 ca** có clip, frame, mô tả, lựa chọn từng người, phân loại A–D).
+  - Nộp **≥ 3 Google Form** đề xuất sửa guideline (bắt buộc có bằng chứng clip + frame, quy tắc hiện hành, quy tắc đề xuất, ảnh hưởng số track; **ảnh đính kèm phải làm mờ biển số xe, mặt người và che GPS**).
+- **Coach duyệt live (8′):** Khi coach trả kết quả (`Approve / Reject / Need info`) trên Sheet, **Mem 5** cập nhật `guideline_v1.md` và ghi `changelog.md` (mỗi dòng trỏ đúng mã `cr_id`; tuyệt đối không sửa guideline miệng mà không qua form để tránh bị trừ 5đ).
 
 ---
 
 ### 11:50–12:10 (20′) · Task 6: Round 2, QA mẫu & Quyết định
-- **Đổi vai** theo bảng mục 1B.
+- **Đổi vai** theo bảng 1B.
 - **Round 2 (8′):**
   - **Mem 1, 4, 5:** Sửa lại các track bị ảnh hưởng bởi `guideline_v1.md` trên `c01`, `c02`.
   - **Mem 2 (Reviewer mới):** So sánh các bản sửa và chốt 2 file **team-gold** (`teamA_c01_gold.xml`, `teamA_c02_gold.xml`). Chạy lại `iaa_video.py` để ghi chỉ số **v0 → v1** vào `iaa_report.md`.
@@ -151,12 +160,12 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
     python code/check_dataset.py --sources sources.csv --frames-dir frames
     python code/gold_compare.py --gold cvat_export/teamA_c01_gold.xml --ann cvat_export/teamA_c01_ann1.xml --qc-csv qc2_sheet.csv --samples 60
     ```
-- **Quyết định (4′):** **Mem 3 (Guideline owner mới)** tổng hợp số liệu và viết memo 5 dòng vào `decision.md` (`Release / Hold / Rework`).
+- **Quyết định (4′):** **Mem 3 (Guideline owner mới)** áp quy tắc (`< 60` nhãn → kiểm thêm; `≥ 1` lỗi nặng → **Rework** trừ `QCD-25` thiếu nguồn → **Hold**; lỗi chính `> 5%` → **Rework**; còn ca chờ duyệt → **Hold**; còn lại → **Release**) và viết memo 5 dòng vào `decision.md`.
 
 ---
 
 ### 12:10–12:20 (10′) · Task 7: Chuẩn bị Present
-- **Mem 3 + cả nhóm:** Điền khuôn **5 slide** (ngắn gọn, ưu tiên bảng/số liệu; **ảnh frame bắt buộc làm mờ biển số, mặt người, che GPS**):
+- **Mem 3 + cả nhóm:** Điền khuôn **5 slide** (mỗi slide vài dòng + bảng/biểu đồ; **ảnh frame bắt buộc làm mờ biển số, mặt người, che GPS**):
   1. Dữ liệu & pre-label (nguồn 10 clip, loại cảnh, clip loại; model & tỉ lệ giữ/sửa/xoá).
   2. Quy trình & phân vai (Round 1 → Round 2).
   3. Đồng thuận v0 → v1 (số liệu cụ thể).
@@ -170,7 +179,7 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 - **12:20–12:50 (30′) Present:** Nhóm chủ động giơ tay xung phong trình bày (4′ nói + 1′ hỏi đáp) để nhận **+4 điểm cộng** (tối đa 6 suất).
 - **12:50–13:00 (10′) Kết thúc:**
   - Nộp đủ 9 hạng mục lên **Google Drive của nhóm** (xem checklist dưới).
-  - Mỗi cá nhân tự làm **Exit ticket (3 câu)** trên form lớp và **Retro (3 câu)**.
+  - Mỗi cá nhân tự làm **Exit ticket (3 câu, 7đ)** trên form lớp và **Retro (3 câu, 3đ)**.
 
 ---
 
@@ -184,3 +193,10 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 - [ ] `qc2_sheet.csv` (mẫu ≥ 60 nhãn + mã QCD) + `decision.md` (memo 5 dòng)
 - [ ] `present.pdf` (đủ 5 slide, ảnh đã làm mờ biển số/mặt người/GPS)
 - [ ] `code/` (toàn bộ code trong thư mục `code/`, đã test `python code/test_examples.py`)
+
+---
+
+## 5. Xử lý sự cố nhanh để không mất điểm
+- **10:05 chưa đủ 10 clip:** Có ≥ 8 clip hợp lệ (đủ 2 overlap clip) thì làm tiếp và ghi rõ vào `decision.md`; dưới 8 clip phải nhận gói dự phòng của coach (tối đa 3/10đ thu thập).
+- **Trễ > 5′ ở Task 3 (Round 1):** Bớt số clip riêng, **tuyệt đối không cắt** 2 overlap clip, Task 4 (IAA) và Task 5 (Triage).
+- **Kết luận thiếu số liệu / sửa guideline miệng:** Mỗi kết luận không kèm số liệu bị trừ 5đ (tối đa −10đ); sửa quy tắc không gửi form bị trừ 5đ.
