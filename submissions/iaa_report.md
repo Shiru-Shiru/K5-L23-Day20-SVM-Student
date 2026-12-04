@@ -1,6 +1,6 @@
 # Báo cáo đồng thuận (IAA v0 → v1) — Nhóm S
 
-> Đã chạy đủ ba cặp Round 1 trên hai clip, xem bảng cuối file. Phần so v0 → v1 bên dưới vẫn chỉ là cặp Sơn–Dũng. XML v1 do script tạo; chưa có bằng chứng CR được duyệt hoặc xác nhận team-gold. Các số 0 từ script không chứng minh không có ID switch/flicker thực tế.
+> Đã chạy đủ ba cặp Round 1 trên hai clip, xem bảng cuối file. Phần so v0 → v1 bên dưới vẫn chỉ là cặp Sơn–Dũng. `c02` team-gold đã được cập nhật theo đồng thuận Châu v0–Dũng v1; `c01` chưa được adjudicate. XML v1 do script tạo, chưa có bằng chứng CR được coach duyệt. Các số 0 từ script không chứng minh không có ID switch/flicker thực tế.
 
 - **2 Overlap clip:**
   - `c01` (loại cảnh: `vach_ro`, chiều tối, TP.HCM — xe máy che vạch nhiều)
@@ -44,4 +44,11 @@
 | c01 | 0.217 | 10.36 | color=1.000; style=1.000 | 0 |
 | c02 | 0.610 | 0.00 | group=0.000 | 0 |
 
-Đầu vào: bản Sơn _v1 trên repo, bản Dũng _v1 xuất từ task 52/53 sau khi sửa style. Bảng này thay thế các số v1 Sơn–Dũng cũ ở trên. c02 không có lane khớp nên độ lệch 0 từ script phải đọc là N/A. Kappa group c02 hiện là 0: bản Dũng vẫn unknown, bản Sơn đã đổi chi_dan. Cần xác nhận bản vòng 2 của Châu và kết quả coach duyệt; không ghi đè team-gold.
+Đầu vào: bản Sơn `_v1` trên repo, bản Dũng `_v1` xuất từ task 52/53 sau khi sửa style. Bảng này thay thế các số v1 Sơn–Dũng cũ ở trên. `c02` không có lane khớp với bản Sơn nên độ lệch `0` từ script phải đọc là `N/A`. Kappa `group` `c02` của cặp Sơn–Dũng hiện là `0`: bản Dũng vẫn `unknown`, bản Sơn đã đổi `chi_dan`. Đây là bất đồng còn lại với Sơn; gold `c02` đã được adjudicate theo Châu–Dũng.
+
+- **Xác nhận bản `c01`–`c02` vòng 2 của Châu (Mem 2):** Giữ nguyên bản vòng 1 (`c01_VuMinhChau.xml`, `c02_VuMinhChau.xml`), không xuất file XML `_v1` mới (do Mem 2 chuyển sang vai Reviewer ở Round 2).
+
+## Review team-gold (04/12/2026)
+
+- **c02 — consensus content confirmed:** `teamA_c02_gold.xml` now matches exactly, frame-by-frame, both `c02_VuMinhChau.xml` and `NhomS_c02_NguyenManhDung_v1.xml`. Updated `lane.style` on track 1, frames 0–7, from `solid` to `dashed`. IAA vs both consensus files: F1=1.000, polyline deviation=0 px, kappa style/color/group=1.000. `c02_NguyenHongSon_v1.xml` remains different (F1=0.610; no lane matches; group kappa=0). This is an in-repo reviewer update; coach approval/CVAT re-export is not yet recorded.
+- **c01 — not confirmed:** the existing `teamA_c01_gold.xml` is byte-identical to Dung Round 1, not an adjudicated consensus. It scores F1=0.012 against Chau v0 and F1=0.217 against Son v1; lane geometry and style require frame-by-frame adjudication before approving gold.

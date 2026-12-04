@@ -1,8 +1,72 @@
-clip_id,frame,track_id,code,severity,description,checked_by
-c01,,,QCD-25,nang,Nguon hoac giay phep/consent chua du can xac minh; can bo sung truoc khi Release.,Vu Minh Chau
-c02,,,QCD-25,nang,Nguon hoac giay phep/consent chua du can xac minh; can bo sung truoc khi Release.,Vu Minh Chau
-c07,,,QCD-25,nang,Da co URL va moc cat; giay phep chua xac minh. Hold cho bo sung bang chung; khong ket luan nguon bi cam.,Vu Minh Chau
-c08,,,QCD-25,nang,Da co URL va moc cat; giay phep chua xac minh. Hold cho bo sung bang chung; khong ket luan nguon bi cam.,Vu Minh Chau
-"c07,c08",,,QCD-27,nhe,Chua nhan frame c07/c08 tren may kiem; can doi chieu goi Drive. QCD-27 muc nhe theo HTML; khong suy ra du lieu nhom bi mat.,Vu Minh Chau
-c05,,,QCD-25,nang,Metadata cho biet Creative Commons; chua luu bang chung va xac minh moc cat goc. Hold cho xac nhan.,AI document audit
-c06,,,QCD-25,nang,Metadata cho biet Creative Commons; chua luu bang chung va xac minh moc cat goc. Hold cho xac nhan.,AI document audit
+﻿clip_id,frame,track_id,code,severity,description,checked_by
+c03,1,0,none,none,"Mau QA 1/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,3,1,none,none,"Mau QA 2/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,6,0,none,none,"Mau QA 3/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,8,1,none,none,"Mau QA 4/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,10,2,none,none,"Mau QA 5/60; da doi chieu frame va annotation crosswalk; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,13,0,none,none,"Mau QA 6/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,15,2,none,none,"Mau QA 7/60; da doi chieu frame va annotation crosswalk; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c03,18,1,none,none,"Mau QA 8/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,1,0,none,none,"Mau QA 9/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,3,2,none,none,"Mau QA 10/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,6,0,none,none,"Mau QA 11/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,8,2,none,none,"Mau QA 12/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,11,0,none,none,"Mau QA 13/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,13,2,none,none,"Mau QA 14/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,16,0,none,none,"Mau QA 15/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c04,18,2,none,none,"Mau QA 16/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,1,0,none,none,"Mau QA 17/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,3,2,none,none,"Mau QA 18/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,5,6,none,none,"Mau QA 19/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,8,2,none,none,"Mau QA 20/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,11,0,none,none,"Mau QA 21/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,13,5,none,none,"Mau QA 22/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,16,0,none,none,"Mau QA 23/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,18,8,none,none,"Mau QA 24/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,1,1,none,none,"Mau QA 25/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,4,0,none,none,"Mau QA 26/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,7,0,none,none,"Mau QA 27/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,10,0,none,none,"Mau QA 28/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,12,1,none,none,"Mau QA 29/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,14,2,none,none,"Mau QA 30/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,16,3,none,none,"Mau QA 31/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c06,18,3,none,none,"Mau QA 32/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,0,23,none,none,"Mau QA 33/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,2,21,none,none,"Mau QA 34/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,4,23,none,none,"Mau QA 35/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,7,2,none,none,"Mau QA 36/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,10,2,none,none,"Mau QA 37/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,13,18,none,none,"Mau QA 38/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c07,17,19,none,none,"Mau QA 39/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c08,1,1,none,none,"Mau QA 40/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c08,3,5,none,none,"Mau QA 41/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c08,5,9,QC1-02,chinh,Mau QA 42/60; crosswalk duoc export dang polyline thay vi polygon theo labels.json (sai kieu hinh hoc).,Vu Minh Chau
+c08,8,5,none,none,"Mau QA 43/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c08,10,10,none,none,"Mau QA 44/60; da doi chieu frame va annotation traffic_sign; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c08,14,1,none,none,"Mau QA 45/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c08,17,3,none,none,"Mau QA 46/60; da doi chieu frame va annotation traffic_light; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,1,1,none,none,"Mau QA 47/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,4,1,none,none,"Mau QA 48/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,6,2,none,none,"Mau QA 49/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,9,2,none,none,"Mau QA 50/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,12,2,none,none,"Mau QA 51/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,15,2,none,none,"Mau QA 52/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c09,18,2,none,none,"Mau QA 53/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,1,1,none,none,"Mau QA 54/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,4,0,none,none,"Mau QA 55/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,7,0,none,none,"Mau QA 56/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,10,0,none,none,"Mau QA 57/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,12,2,none,none,"Mau QA 58/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,15,2,none,none,"Mau QA 59/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c10,18,1,none,none,"Mau QA 60/60; da doi chieu frame va annotation lane; khong thay loi ro rang trong mau, khong doi chieu team-gold.",Vu Minh Chau
+c05,2,7,QCV-21,nhe,Track traffic_sign dung outside=1 thay vi occluded=1 tai f3->f11 khi bi che khuat tam thoi; giu dung ID.,Vu Minh Chau
+c05,14,7,QCV-21,nhe,Track traffic_sign dung outside=1 thay vi occluded=1 tai f15->f16 khi bi che khuat tam thoi; giu dung ID.,Vu Minh Chau
+c03,14,0,QCV-23,none,"Da kiem tra frame lien ke (f13->f16): chuyen dong tu nhien khi xe di qua den o mep trai khung hinh, khong phai loi giat.",Vu Minh Chau
+c04,18,1,QCV-23,nhe,Dinh giua cua polyline lane truot doc theo vach 37.3px tai f18->f19; khong lam sai huong tuyen chinh.,Vu Minh Chau
+c05,0,0,QCV-23,none,"Da kiem tra frame lien ke (f0->f2): noi suy tuyen tinh deu do xe di chuyen, khong phai loi giat.",Vu Minh Chau
+c06,0,2,QCV-23,none,"Da kiem tra frame lien ke (f0->f2): chuyen dong deu cua vach duong khi xe tien toi, khong phai loi giat.",Vu Minh Chau
+c07,10,28,QCV-24,nhe,"Track traffic_light chi ton tai 1 frame (f10), kich thuoc nho (~8x9px) va thieu thuoc tinh color.",Vu Minh Chau
+c07,,,QCD-25,nang,Nguon co URL va moc cat; license chua xac minh theo sources.csv.,Vu Minh Chau
+c08,,,QCD-25,nang,Nguon co URL va moc cat; license chua xac minh theo sources.csv.,Vu Minh Chau
+c05,,,QCD-25,nang,Metadata ghi Creative Commons; chua co bang chung license va xac nhan moc cat video goc trong sources.csv.,Vu Minh Chau
+c06,,,QCD-25,nang,Metadata ghi Creative Commons; chua co bang chung license va xac nhan moc cat video goc trong sources.csv.,Vu Minh Chau
