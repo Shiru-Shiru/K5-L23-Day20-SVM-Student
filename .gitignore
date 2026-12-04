@@ -1,0 +1,22 @@
+# Raw videos and unblurred frames (privacy & size - upload to Drive, do NOT push to GitHub)
+raw/
+frames/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+contact_sheet.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

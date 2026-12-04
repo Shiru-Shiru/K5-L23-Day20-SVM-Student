@@ -1,0 +1,68 @@
+# K5-L23-Day20-SVM-Student — Lab Ngày 20: Xưởng nhãn video Road/SVM
+
+Repository hỗ trợ nhóm thực hành (4–5 thành viên) thực hiện quy trình gán nhãn video giao thông Việt Nam: thu thập & chuẩn hoá dữ liệu, pre-label, gán độc lập trên CVAT, đo đồng thuận (IAA), triage & cập nhật guideline, QA mẫu và ra quyết định `Release / Hold / Rework`.
+
+> **Lưu ý bảo mật & quyền riêng tư:** Thư mục `raw/` và `frames/` đã được đưa vào `.gitignore`. Không push video gốc hoặc ảnh chưa làm mờ biển số, mặt người, toạ độ GPS lên GitHub công khai; dữ liệu hình ảnh chỉ lưu trên thư mục Drive của lớp.
+
+## 1. Yêu cầu môi trường
+- **Python 3.8+** (chỉ dùng thư viện chuẩn, không cần cài thêm package).
+- **`ffmpeg`** (và `ffprobe` đi kèm) có sẵn trong `PATH`. Kiểm tra bằng `ffmpeg -version`.
+- *(Tuỳ chọn)* `yt-dlp` nếu nhóm tải video Creative Commons từ YouTube.
+
+## 2. Cấu trúc thư mục
+```text
+K5-L23-Day20-SVM-Student/
+├── raw/                    # Video gốc v01.mp4 ... v10.mp4 (gitignored)
+├── frames/                 # 10 clip × 20 frame JPG 1280px (gitignored)
+├── cvat_export/            # File XML xuất từ CVAT (CVAT for video 1.1)
+├── scripts/                # 6 script Python hỗ trợ
+│   ├── make_clips.py
+│   ├── check_dataset.py
+│   ├── prelabel_acceptance.py
+│   ├── iaa_video.py
+│   ├── check_tracks.py
+│   └── gold_compare.py
+├── sources.csv             # Danh sách nguồn & giấy phép 10 clip
+├── edge_cases.csv          # Nhật ký ca khó (≥ 5 ca)
+├── qc2_sheet.csv           # Phiếu kiểm tra chất lượng QC 2 mở rộng
+├── guideline_v0.md         # Bộ hướng dẫn v0 (1 trang)
+├── guideline_v1.md         # Bộ hướng dẫn v1 sau triage
+├── changelog.md            # Nhật ký thay đổi v0 → v1 (trỏ tới CR ID)
+├── prelabel_report.md      # Báo cáo đánh giá pre-label (Task 2)
+├── iaa_report.md           # Báo cáo đồng thuận v0 và v1 (Task 4 & 6)
+└── decision.md             # Memo quyết định Release / Hold / Rework (5 dòng)
+```
+
+## 3. Hướng dẫn chạy các script
+
+### Task 0: Cắt clip & kiểm tra dữ liệu
+```bash
+# Cắt 10 clip (4s, 5 fps = 20 frame, rộng 1280px) từ sources.csv và tạo contact_sheet.jpg
+python scripts/make_clips.py --sources sources.csv --raw-dir raw --out-dir frames --team teamA --contact-sheet contact_sheet.jpg
+
+# Kiểm tra quy cách dữ liệu (QCD-25, QCD-27): đủ 10×20 frame, kích thước, tên, frame trùng, sources.csv
+python scripts/check_dataset.py --sources sources.csv --frames-dir frames
+```
+
+### Task 2: Đánh giá Pre-label
+```bash
+# So sánh file pre-label với file đã sửa (CVAT for video 1.1 XML)
+python scripts/prelabel_acceptance.py --prelabel cvat_export/prelabel.xml --edited cvat_export/edited.xml
+```
+
+### Task 3 & 6: Tự kiểm tra lỗi video (QCV-21…24)
+```bash
+# Kiểm tra ID switch, flicker, hình học giật > 10px, vòng đời track / occluded
+python scripts/check_tracks.py --xml cvat_export/teamA_c01_ann1.xml
+```
+
+### Task 4 & 6: Đo đồng thuận giữa các annotator (IAA)
+```bash
+# Tính F1 (IoU >= 0.5), độ lệch polyline (px), Cohen's kappa, ID switch, flicker
+python scripts/iaa_video.py --xmls cvat_export/teamA_c01_ann1.xml cvat_export/teamA_c01_ann2.xml cvat_export/teamA_c01_ann3.xml
+```
+
+### Task 6: So sánh với team-gold & gợi ý Release / Hold / Rework
+```bash
+python scripts/gold_compare.py --gold cvat_export/teamA_c01_gold.xml --ann cvat_export/teamA_c01_ann1.xml --qc-csv qc2_sheet.csv --samples 60
+```
