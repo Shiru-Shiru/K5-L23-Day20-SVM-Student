@@ -17,7 +17,8 @@ K5-L23-Day20-SVM-Student/
 ├── cvat_export/            # File XML xuất từ CVAT (CVAT for video 1.1)
 ├── code/                   # Code Python nhóm tự viết (Mục 11)
 │   ├── cvat_utils.py
-│   ├── make_clips.py
+│   ├── cut_my_clips.py     # Script để từng thành viên tự cắt 2 video của mình
+│   ├── make_clips.py       # Cắt toàn bộ hoặc ghép contact_sheet.jpg (--contact-sheet-only)
 │   ├── check_dataset.py
 │   ├── prelabel_acceptance.py
 │   ├── iaa_video.py
@@ -42,10 +43,16 @@ K5-L23-Day20-SVM-Student/
 python code/test_examples.py
 ```
 
-### Task 0: Cắt clip & kiểm tra dữ liệu
+### Task 0: Từng thành viên tự cắt 2 clip & kiểm tra dữ liệu
 ```bash
-# Cắt 10 clip (4s, 5 fps = 20 frame, rộng 1280px) từ sources.csv và tạo contact_sheet.jpg
-python code/make_clips.py --sources sources.csv --raw-dir raw --out-dir frames --team teamA --contact-sheet contact_sheet.jpg
+# Cách 1 (khuyên dùng): Mỗi người tự cắt 2 clip của mình theo clip_id trong sources.csv
+python code/cut_my_clips.py --clips c03 c04 --team teamA
+
+# Cách 2: Cắt trực tiếp từ 1 file video trên máy (không cần đợi điền sources.csv)
+python code/cut_my_clips.py --video raw/v03.mp4 --clip c03 --start 00:01:23 --team teamA
+
+# Sau khi cả 5 người cắt xong đủ c01..c10, ghép contact_sheet.jpg từ frames/
+python code/make_clips.py --contact-sheet-only --out-dir frames --contact-sheet contact_sheet.jpg
 
 # Kiểm tra quy cách dữ liệu (QCD-25, QCD-27): đủ 10×20 frame, kích thước, tên, frame trùng, sources.csv
 python code/check_dataset.py --sources sources.csv --frames-dir frames

@@ -109,11 +109,24 @@ def main() -> int:
     parser.add_argument("--out-dir", default="frames", help="Output directory for extracted frames")
     parser.add_argument("--team", default="teamA", help="Team prefix for frame filenames")
     parser.add_argument("--contact-sheet", default="contact_sheet.jpg", help="Output contact sheet path")
+    parser.add_argument(
+        "--contact-sheet-only",
+        action="store_true",
+        help="Skip cutting videos and only build contact_sheet.jpg from existing frames/* directories",
+    )
     args = parser.parse_args()
 
     sources_path = Path(args.sources)
     raw_dir = Path(args.raw_dir)
     out_dir = Path(args.out_dir)
+
+    if args.contact_sheet_only:
+        clip_dirs = sorted(p for p in out_dir.iterdir() if p.is_dir()) if out_dir.exists() else []
+        if not clip_dirs:
+            print(f"[ERROR] No clip directories found under {out_dir}", file=sys.stderr)
+            return 1
+        build_contact_sheet(clip_dirs, Path(args.contact_sheet))
+        return 0
 
     if not sources_path.exists():
         print(f"[ERROR] Missing {sources_path}", file=sys.stderr)
