@@ -15,7 +15,8 @@ K5-L23-Day20-SVM-Student/
 ├── raw/                        # Video gốc v01.mp4 ... v10.mp4 (gitignored)
 ├── frames/                     # 10 clip × 20 frame JPG 1280px (gitignored)
 ├── labels.json                 # Bộ 5 nhãn Road v2.0 chuẩn cho CVAT (Raw JSON)
-├── walkthrough.md              # Hướng dẫn chi tiết từng bước cho nhóm 5 người
+├── docs/                       # Tài liệu hướng dẫn dùng chung
+│   └── walkthrough.md          # Hướng dẫn thực hành từng bước
 ├── code/                       # Code Python nhóm tự viết (Mục 11)
 │   ├── cvat_utils.py
 │   ├── cut_my_clips.py         # Script để từng thành viên tự cắt 2 video của mình
@@ -39,6 +40,8 @@ K5-L23-Day20-SVM-Student/
     ├── iaa_report.md           # Báo cáo đồng thuận v0 và v1 (Task 4 & 6)
     └── decision.md             # Memo quyết định Release / Hold / Rework (5 dòng)
 ```
+
+[Hướng dẫn thực hành](docs/walkthrough.md). Các lệnh trong tài liệu chạy từ thư mục gốc repository. Sản phẩm nộp bài nằm trong `submissions/`.
 
 ## 3. Hướng dẫn chạy các script
 
