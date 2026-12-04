@@ -1,6 +1,6 @@
 # Báo Cáo Tổng Hợp Lab Ngày 20: Xưởng Nhãn Video Road/SVM — Nhóm S
 
-> Báo cáo tổng hợp toàn bộ quy trình, số liệu thực nghiệm (Round 1 → Round 2) và quyết định bàn giao của **Nhóm S**.
+> Bản tổng hợp chưa hoàn tất. Quyết định hiện tại là Hold: cần kiểm mẫu clip riêng, xác nhận nguồn và kết quả duyệt guideline. Các số liệu IAA bên dưới mới được báo cáo cho cặp Sơn–Dũng.
 
 ---
 
@@ -17,6 +17,8 @@
 ---
 
 ## 2. Dữ liệu thu thập (`submissions/sources.csv`)
+
+Bảng nguồn bên dưới cần đối chiếu bản CSV mới: c07–c08 đã có URL/mốc cắt nhưng giấy phép chưa xác minh, source_type=unknown. Tổng 200 frame là quy mô dự kiến; việc thiếu frame trên máy kiểm cần đối chiếu Drive, không coi là mất dữ liệu toàn nhóm.
 Tổng số: **10 clip × 20 frame (4 giây, 5 fps, rộng 1280 px) = 200 frame** (2 overlap clip `c01`, `c02` + 8 clip riêng `c03`–`c10`).
 
 | Clip | Nguồn (`source_type`) | Địa điểm | Cảnh (`scene`) | Điều kiện | Overlap | Trạng thái nguồn (`QCD-25`) |
@@ -35,6 +37,8 @@ Tổng số: **10 clip × 20 frame (4 giây, 5 fps, rộng 1280 px) = 200 frame*
 ---
 
 ## 3. Đánh giá Pre-label (`submissions/prelabel_report.md`)
+
+Chưa kiểm chứng lại các số liệu dưới đây: XML prelabel_c01/c02 đã bị xoá khỏi cây hiện tại. Cần khôi phục từ lịch sử Git hoặc cung cấp log gốc; không dùng bản ghi nhận chạy model để thay thế dữ liệu đo thực tế.
 - **Model thử nghiệm:** `yolo11n.pt` (COCO) + `nvidia/segformer-b0-finetuned-cityscapes-512-1024` (qua `code/run_prelabel.py`) trên `c01` và `c02`.
 - **Kết quả đo trên `c01` (`prelabel_c01.xml` vs `c01_NguyenHongSon.xml`):**
   - **Accept (Giữ):** `0` (0%) · **Edit (Sửa):** `0` (0%) · **Delete (Xoá):** `5` (**100%**) · **Missed (Bỏ sót):** `2` (với bản Dũng: Delete `5/5`, Missed `8`) · **ID switch:** `0`.
@@ -56,11 +60,15 @@ Tổng số: **10 clip × 20 frame (4 giây, 5 fps, rộng 1280 px) = 200 frame*
   - `EC-04` (`c09`, f4): `crosswalk` bị che > 50% diện tích → giữ 1 polygon + `occluded=1` hay tách 2 mảnh (`Type B`).
   - `EC-05` (`c09`, f14): Đèn giao thông ở rất xa (`< 15 px`) khó xác định màu → gán hay bỏ qua (`Type C`).
   - `EC-06` (`c10`, f10): Vạch `lane` lề phải ban đêm bị che kín từ f6–f19 → giữ `occluded=1` hay đặt `outside=1` (`Type B`).
-- **Quy tắc cập nhật ở `guideline_v1.md`:** Thống nhất phân biệt `solid` vs `dashed` (`CR-NhomS-01`); dùng `occluded="1"` (giữ `outside="0"`) khi bị che tạm thời ≤ 5 frame (`CR-NhomS-02`); sửa lỗi chập điểm `f8` ở `c02` và gán `traffic_sign.group = chi_dan` khi nhìn rõ (`CR-NhomS-03`).
+- `code/apply_round2.py` tham chiếu CR-NhomS-01…03 và tạo XML v1 bằng thay chuỗi. Tuy nhiên guideline v1/changelog vẫn là mẫu, các ca còn open và chưa có mã form hay bằng chứng coach duyệt. Chưa được coi các quy tắc này là đã duyệt.
 
 ---
 
+> Latest CVAT re-export: c01 F1=0.217, polyline=10.36 px, kappa style/color=1; c02 F1=0.610, no lane matches, kappa group=0. See final table in iaa_report.md; older group=1 values below are historical, not current.
+
 ## 5. Đo đồng thuận IAA (`v0 → v1`)
+
+Các bản v1 là đầu ra script, chưa có bằng chứng duyệt guideline hoặc xác nhận adjudication team-gold. Cần thêm so sánh các cặp với Châu. Kết quả 0 từ script không chứng minh không có ID switch hoặc flicker về ngữ nghĩa.
 Nguồn đo: `code/iaa_video.py` trên cặp **Nguyễn Hồng Sơn** vs **Nguyễn Mạnh Dũng** (`c01`, `c02`).
 
 | Chỉ số | `c01` (`v0 → v1`) | `c02` (`v0 → v1`) | Ngưỡng đạt |
@@ -75,16 +83,20 @@ Nguồn đo: `code/iaa_video.py` trên cặp **Nguyễn Hồng Sơn** vs **Nguy�
 
 ---
 
-## 6. Kiểm tra chất lượng (QA) & Memo Quyết định
-- **So sánh với `team-gold` (`code/gold_compare.py`, `--samples 60`):**
-  - `c01` (`c01_NguyenHongSon_v1.xml` vs `teamA_c01_gold.xml`): `F1 = 0.217`, `Polyline dev = 10.36 px`, `kappa style = 1.000, color = 1.000`, `ID switches = 0`.
-  - `c02` (`c02_NguyenHongSon_v1.xml` vs `teamA_c02_gold.xml`): `F1 = 0.610`, `kappa group = 1.000`, `ID switches = 0`.
-  - Kiểm tra `submissions/qc2_sheet.csv` (do **Vũ Minh Châu** thực hiện): **60/60** mẫu nhãn đạt (`0` lỗi nhãn nặng/chính/nhẹ), nhưng phát hiện **4 lỗi `QCD-25`** (`c01`, `c02`, `c07`, `c08` thiếu thông tin nguồn/URL) và **1 lỗi nặng `QCD-27`** (thiếu dữ liệu 20 frame của `c07`, `c08`).
-- **Memo quyết định 5 dòng (`submissions/decision.md`):**
-  ```text
-  Nhóm: Nhóm S   Guideline: v1   Ngày: 2026-12-04   Dữ liệu: 10 clip / 200 frame (0 tự quay, 2 dashcam người thân, 8 Creative Commons)
-  Mẫu kiểm: 60 nhãn (≥ 60) · lỗi nặng: 0 (nhãn) · lỗi chính: 0.00% · lỗi nhẹ: 0 · lỗi dữ liệu (QCD): 4 lỗi QCD-25 (c01, c02, c07, c08) và 1 lỗi nặng QCD-27 (thiếu frame c07, c08)
-  Đồng thuận (2 overlap clip): F1 c01 0.205 → 0.217, c02 0.615 → 0.610; kappa style 0.000 → 1.000; ID switch 0 → 0
-  Quyết định: Rework — lý do: Theo quy tắc QC2 có 1 lỗi nặng QCD-27 (thiếu thư mục 20 frame c07, c08) và 4 lỗi QCD-25 (thiếu nguồn/URL ở c01, c02, c07, c08); cần bổ sung đủ frame & nguồn trước khi bàn giao
-  Rủi ro còn lại: F1 lớp lane giữa hai annotator còn thấp (0.217 và 0.000) do khác biệt số track; cần đồng bộ c07, c08 từ Phạm Hoàng Minh
-  ```
+
+## 6. QA
+
+- 60 dòng kiểm c01 được giữ nguyên trong `qc_overlap_review.csv`. Đây là overlap, không phải mẫu ≥60 nhãn từ clip riêng theo HTML.
+- `qc2_sheet.csv` giữ các vấn đề dữ liệu chờ xử lý. Chưa có đủ bản ghi kiểm nhãn clip riêng để kết luận tỷ lệ lỗi 0%.
+- QCD-27 có mức nhẹ. Frame c07/c08 chưa có trên máy kiểm cần được đối chiếu Drive; không suy ra nhóm đã mất dữ liệu.
+- QCD-25 thiếu thông tin nguồn dẫn đến Hold chờ bổ sung. c01/c02 thiếu URL; c07/c08 chưa xác minh giấy phép; c05/c06 còn chờ bằng chứng và xác nhận mốc cắt.
+- Quyết định tạm thời: **Hold — kiểm thêm mẫu, bổ sung nguồn và kết quả duyệt**. Không kết luận Rework từ QCD-27 mức nhẹ. Memo cập nhật tại `decision.md`.
+
+## 7. Việc còn thiếu
+
+1. Châu: QA ≥60 nhãn từ clip riêng, ghi mã và mức lỗi theo thực tế.
+2. Sơn, Châu, Minh: bổ sung IAA các cặp có Châu; xác nhận team-gold và sửa v1.
+3. Đạt: hoàn thiện guideline v1/changelog theo form thật; cung cấp mã CR và kết quả coach duyệt.
+4. Chủ từng nguồn: xác nhận giấy phép và dữ liệu; đồng bộ frame qua Drive.
+5. Nhóm: bổ sung XML/log pre-label c01/c02 để kiểm chứng báo cáo.
+6. Dũng: chốt quyết định và slide sau khi đủ đầu vào. Còn thiếu PDF guideline v0/v1 và present.pdf.

@@ -1,0 +1,26 @@
+{
+  "c01": {
+    "overall_f1": 0.2166666666666667,
+    "cls_f1": {
+      "lane": 0.2166666666666667
+    },
+    "mean_poly_px": 10.356967455098994,
+    "kappas": {
+      "color": 1.0,
+      "style": 1.0
+    },
+    "id_switches": 0
+  },
+  "c02": {
+    "overall_f1": 0.6095238095238097,
+    "cls_f1": {
+      "lane": 0.0,
+      "traffic_sign": 0.9696969696969697
+    },
+    "mean_poly_px": 0.0,
+    "kappas": {
+      "group": 0.0
+    },
+    "id_switches": 0
+  }
+}

@@ -1,0 +1,10 @@
+=== IAA Video Report ===
+Flicker (c01_NguyenHongSon_v1.xml): 0
+Flicker (NhomS_c01_NguyenManhDung_v1.xml): 0
+
+Pair: c01_NguyenHongSon_v1.xml vs NhomS_c01_NguyenManhDung_v1.xml
+  Overall F1      : 0.217
+  Polyline dev(px): 10.36
+  ID switches     : 0
+  Class F1        : lane=0.217
+  Cohen's kappa   : color=1.000, style=1.000

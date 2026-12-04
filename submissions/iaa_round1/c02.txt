@@ -1,0 +1,25 @@
+=== IAA Video Report ===
+Flicker (c02_NguyenHongSon.xml): 0
+Flicker (c02_VuMinhChau.xml): 0
+Flicker (NhomS_c02_NguyenManhDung.xml): 0
+
+Pair: c02_NguyenHongSon.xml vs c02_VuMinhChau.xml
+  Overall F1      : 0.615
+  Polyline dev(px): 0.00
+  ID switches     : 0
+  Class F1        : lane=0.000, traffic_sign=0.970
+  Cohen's kappa   : group=1.000
+
+Pair: c02_NguyenHongSon.xml vs NhomS_c02_NguyenManhDung.xml
+  Overall F1      : 0.615
+  Polyline dev(px): 0.00
+  ID switches     : 0
+  Class F1        : lane=0.000, traffic_sign=0.970
+  Cohen's kappa   : group=1.000
+
+Pair: c02_VuMinhChau.xml vs NhomS_c02_NguyenManhDung.xml
+  Overall F1      : 1.000
+  Polyline dev(px): 0.00
+  ID switches     : 0
+  Class F1        : lane=1.000, traffic_sign=1.000
+  Cohen's kappa   : style=0.000, color=1.000, group=1.000

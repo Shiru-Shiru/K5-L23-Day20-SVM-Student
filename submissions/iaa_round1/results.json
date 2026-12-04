@@ -1,0 +1,122 @@
+{
+  "c01": {
+    "files": {
+      "Son": {
+        "path": "submissions\\cvat_export\\c01_NguyenHongSon.xml",
+        "sha256": "9a872f8b33bbad202bccee366e5299ec5dd815349ca457d5307c58df85a233c4"
+      },
+      "Chau": {
+        "path": "submissions\\cvat_export\\c01_VuMinhChau.xml",
+        "sha256": "a2aa167006843c5d25a3519f7406bd31e28351446628a4e5a2ddfc309b366fa6"
+      },
+      "Dung": {
+        "path": "submissions\\cvat_export\\NhomS_c01_NguyenManhDung.xml",
+        "sha256": "43a0ddd38eb9bf3a24a0597d55dd257b62aa945f55a6e0dae5112e8e29761b9d"
+      }
+    },
+    "flicker": {
+      "Son": 0,
+      "Chau": 0,
+      "Dung": 0
+    },
+    "pairs": {
+      "Son-Chau": {
+        "overall_f1": 0.03809523809523809,
+        "cls_f1": {
+          "lane": 0.03809523809523809
+        },
+        "mean_poly_px": 13.84016977934607,
+        "kappas": {
+          "style": 1.0,
+          "color": 1.0
+        },
+        "id_switches": 0
+      },
+      "Son-Dung": {
+        "overall_f1": 0.2051282051282051,
+        "cls_f1": {
+          "lane": 0.2051282051282051
+        },
+        "mean_poly_px": 10.493820613834936,
+        "kappas": {
+          "style": 0.0,
+          "color": 1.0
+        },
+        "id_switches": 0
+      },
+      "Chau-Dung": {
+        "overall_f1": 0.012195121951219513,
+        "cls_f1": {
+          "lane": 0.012195121951219513
+        },
+        "mean_poly_px": 14.775163221080504,
+        "kappas": {
+          "style": 0.0,
+          "color": 1.0
+        },
+        "id_switches": 0
+      }
+    }
+  },
+  "c02": {
+    "files": {
+      "Son": {
+        "path": "submissions\\cvat_export\\c02_NguyenHongSon.xml",
+        "sha256": "1a960e49185a1d7765c9b88d9f334aa1071cd7d608ac55c97ec7ae57bd4f5520"
+      },
+      "Chau": {
+        "path": "submissions\\cvat_export\\c02_VuMinhChau.xml",
+        "sha256": "46cdc6ad0a06c350b711fc34d96c8a7305d3cd114a737289d0c0a96633668c4a"
+      },
+      "Dung": {
+        "path": "submissions\\cvat_export\\NhomS_c02_NguyenManhDung.xml",
+        "sha256": "7987e0ce8b6df2d9d744e6c59d9c5053b71ca5b45c82a7084545334bba87785b"
+      }
+    },
+    "flicker": {
+      "Son": 0,
+      "Chau": 0,
+      "Dung": 0
+    },
+    "pairs": {
+      "Son-Chau": {
+        "overall_f1": 0.6153846153846153,
+        "cls_f1": {
+          "lane": 0.0,
+          "traffic_sign": 0.9696969696969697
+        },
+        "mean_poly_px": 0.0,
+        "kappas": {
+          "group": 1.0
+        },
+        "id_switches": 0
+      },
+      "Son-Dung": {
+        "overall_f1": 0.6153846153846153,
+        "cls_f1": {
+          "lane": 0.0,
+          "traffic_sign": 0.9696969696969697
+        },
+        "mean_poly_px": 0.0,
+        "kappas": {
+          "group": 1.0
+        },
+        "id_switches": 0
+      },
+      "Chau-Dung": {
+        "overall_f1": 1.0,
+        "cls_f1": {
+          "lane": 1.0,
+          "traffic_sign": 1.0
+        },
+        "mean_poly_px": 0.0,
+        "kappas": {
+          "style": 0.0,
+          "color": 1.0,
+          "group": 1.0
+        },
+        "id_switches": 0
+      }
+    }
+  }
+}
