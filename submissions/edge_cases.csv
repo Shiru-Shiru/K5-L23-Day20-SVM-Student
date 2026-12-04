@@ -1,6 +1,6 @@
 ec_id,clip_id,frame,description,annotator_choices,triage_type,cr_id,status
-EC-01,,,,,,,
-EC-02,,,,,,,
-EC-03,,,,,,,
-EC-04,,,,,,,
-EC-05,,,,,,,
+EC-01,c09,4,Vach crosswalk bi xe o to trang va nhieu xe may che mat hon 50% dien tich,Ann1 giu 1 polygon + occluded=1; Ann2 tach thanh 2 manh nho,B,,open
+EC-02,c09,15,Vach lane dut net ben phai bi xe may che kin phan duoi khung hinh nhieu frame lien tiep,Ann1 van noi suy va bat occluded=1; Ann2 ngat track som,B,,open
+EC-03,c09,14,Den giao thong o rat xa phia truoc (<15px) kho xac dinh ro mau do/vang,Ann1 gan traffic_light color=red; Ann2 bo qua vi qua nho/mo,C,,open
+EC-04,c10,12,Ban dem anh den pha o to va xe may lam loa vach lane trang giua duong,Ann1 gan color=white; Ann2 chuyen color=unknown trong 2 frame loa,B,,open
+EC-05,c10,10,Vach lane sat le phai bi xe taxi xanh va xe may che kin tu frame 6 den frame 19,Ann1 bat occluded=1 giu track; Ann2 danh outside=1 ket thuc track,B,,open
