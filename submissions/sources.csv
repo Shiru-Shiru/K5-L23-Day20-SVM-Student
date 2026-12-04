@@ -1,11 +1,11 @@
 clip_id,video_file,source_type,url_or_owner,licence_or_consent,recorded_date,location,start_time,scene,conditions,overlap,note
 c01,6 PM Rush Hour in Ho Chi Minh City  Thousands of Motorcycles - Vietnam Motion Cam (1080p, h264).mp4,creative_commons,,Creative Commons (kiem tra lai URL/giay phep),,TP.HCM,00:05:00,vach_ro,chieu_toi,yes,xe may che vach nhieu
 c02,530 PM Rush Hour in Ho Chi Minh City  Real Vietnam Traffic - Vietnam Motion Cam (1080p, h264).mp4,creative_commons,,Creative Commons (kiem tra lai URL/giay phep),,TP.HCM,00:03:00,vach_ro,ngay,yes,xe may va o to che vach nhieu
-c03,v03.mp4,tu_quay,,,,,,,,no,
-c04,v04.mp4,tu_quay,,,,,,,,no,
-c05,v05.mp4,dashcam_nguoi_than,,,,,,,,no,
-c06,v06.mp4,dashcam_nguoi_than,,,,,,,,no,
-c07,v07.mp4,creative_commons,,,,,,,,no,
-c08,v08.mp4,creative_commons,,,,,,,,no,
-c09,v09.mp4,creative_commons,https://www.youtube.com/watch?v=AbQEdblUIF0,CC-BY (YouTube Creative Commons),2021-01-01,TP.HCM,00:00:01,giao_lo_den,chieu_dong_xe,no,cat tu moc 00:05:12 video goc (co vach qua duong va lan duong)
+c03,c03.mp4,dashcam_nguoi_than,https://www.youtube.com/@BonBonBốnPhương,dong_y_noi_bo,2026-12-04,Hà Nội Việt Nam,00:00:25,giao_lo_den,dem,no,
+c04,c04.mp4,dashcam_nguoi_than,https://www.youtube.com/@BonBonBốnPhương,dong_y_noi_bo,2026-12-04,Hà Nội Việt Nam,00:01:40,duong_vach_ro,chieu_toi,no,
+c05,c05.mp4,dashcam_nguoi_than,,,,,,,,no,
+c06,c06.mp4,dashcam_nguoi_than,,,,,,,,no,
+c07,c07.mp4,creative_commons,,,,,,,,no,
+c08,c08.mp4,creative_commons,,,,,,,,no,
+c09,c09.mp4,creative_commons,https://www.youtube.com/watch?v=AbQEdblUIF0,CC-BY (YouTube Creative Commons),2021-01-01,TP.HCM,00:00:01,giao_lo_den,chieu_dong_xe,no,cat tu moc 00:05:12 video goc (co vach qua duong va lan duong)
 c10,v10.mp4,creative_commons,https://www.youtube.com/watch?v=Gb8T3j2H890,CC-BY (YouTube Creative Commons),2024-01-01,Ha Noi,00:00:01,vach_ro,ban_dem,no,cat tu moc 00:22:31 video goc (duong Pham Hung ban dem)
