@@ -56,18 +56,23 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 - **Phút 7–13 (Chọn đoạn & phủ đủ 4 loại cảnh):**
   - **Mem 1 + Mem 3** chọn mỗi video **1 đoạn 4 giây** rõ mặt đường, đảm bảo 10 clip có đủ: ≥ 2 giao lộ có đèn, ≥ 2 đường vạch rõ, ≥ 2 hẻm/vạch mờ/không vạch, ≥ 2 đoạn nhiều biển báo.
   - Chọn **2 clip khó nhất** (≥ 1 giao lộ có đèn, ≥ 1 đoạn vạch mờ hoặc xe máy che nhiều) làm `c01`, `c02` (`overlap = yes`).
-- **Phút 13–20 (Mỗi người tự cắt 2 clip của mình → ghép & kiểm tra):**
-  - Để không dồn việc cho 1 người, **mỗi thành viên tự chọn đoạn 4s và cắt 20 frame cho 2 video của mình** bằng `cut_my_clips.py` (chia sẵn: **Mem 1** `c01–c02`, **Mem 2** `c03–c04`, **Mem 3** `c05–c06`, **Mem 4** `c07–c08`, **Mem 5** `c09–c10`), rồi điền thông tin 2 dòng của mình vào `sources.csv`:
+- **Phút 13–20 (Mỗi người tự hoàn thành trọn vẹn 2 clip của mình rồi mới đi tiếp):**
+  - **Nguyên tắc:** Không dồn việc cho Data lead. **Từng thành viên (5/5 người) phải tự làm xong 2 clip của mình** (chọn đoạn 4s → chạy `cut_my_clips.py` xuất 20 frame/clip → điền đủ 2 dòng của mình vào `sources.csv` → tự kiểm tra không mờ/chói/trùng frame):
+    - **Mem 1:** `c01`, `c02`
+    - **Mem 2:** `c03`, `c04`
+    - **Mem 3:** `c05`, `c06`
+    - **Mem 4:** `c07`, `c08`
+    - **Mem 5:** `c09`, `c10`
     ```bash
     # Ví dụ Mem 2 tự cắt c03 và c04 (hoặc dùng --video raw/v03.mp4 --clip c03 --start 00:01:23)
     python code/cut_my_clips.py --clips c03 c04 --team teamA
     ```
-  - Sau khi gom đủ 10 thư mục `frames/c01`…`frames/c10` vào máy/Drive chung, **Mem 1 (Data lead)** chạy lệnh ghép `contact_sheet.jpg` và kiểm tra quy cách:
+  - **Điều kiện qua bước (bắt buộc):** Chỉ sau khi **cả 5 người đều hoàn thành đủ 2 clip** (tổng 10 clip = 200 frame) và cập nhật `sources.csv`, **Mem 1 (Data lead)** mới ghép `contact_sheet.jpg` và chạy kiểm tra tổng:
     ```bash
     python code/make_clips.py --contact-sheet-only --out-dir frames --contact-sheet contact_sheet.jpg
     python code/check_dataset.py --sources sources.csv --frames-dir frames
     ```
-  - Cả nhóm xem nhanh `contact_sheet.jpg`, loại bỏ ngay clip mờ, chói nắng hoặc frame trùng.
+  - Khi `check_dataset.py` báo `[PASS]` và cả nhóm duyệt nhanh `contact_sheet.jpg` xong mới chuyển sang **Task 1**.
 - **Phút 20–25 (Tạo task CVAT):**
   - **Mem 1** tạo 1 task CVAT cho mỗi clip riêng (`c03`–`c10`), và **3 task riêng biệt** cho mỗi overlap clip (`teamA_c01_ann1`, `ann2`, `ann3`; tương tự `c02`).
 
