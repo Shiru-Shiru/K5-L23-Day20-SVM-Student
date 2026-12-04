@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Compute video IAA metrics (F1@IoU>=0.5, polyline distance, Cohen's kappa, ID switch, flicker)."""
 
+from __future__ import annotations
+
 import argparse
 from collections import defaultdict
 from itertools import combinations

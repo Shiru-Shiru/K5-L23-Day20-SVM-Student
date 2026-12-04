@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Compare annotator XML against team-gold XML and recommend Release / Hold / Rework."""
 
+from __future__ import annotations
+
 import argparse
 import csv
 from pathlib import Path

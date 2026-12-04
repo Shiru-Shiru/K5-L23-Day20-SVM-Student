@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Validate dataset compliance (QCD-25: sources & license, QCD-27: 10x20 frames, 1280px, no duplicates)."""
 
+from __future__ import annotations
+
 import argparse
 import csv
 import hashlib

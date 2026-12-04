@@ -59,8 +59,8 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 - **Phút 13–20 (Cắt 200 frame & kiểm tra):**
   - **Mem 1** điền đủ cột trong `sources.csv` và chạy:
     ```bash
-    python scripts/make_clips.py --sources sources.csv --raw-dir raw --out-dir frames --team teamA --contact-sheet contact_sheet.jpg
-    python scripts/check_dataset.py --sources sources.csv --frames-dir frames
+    python code/make_clips.py --sources sources.csv --raw-dir raw --out-dir frames --team teamA --contact-sheet contact_sheet.jpg
+    python code/check_dataset.py --sources sources.csv --frames-dir frames
     ```
   - Cả nhóm xem nhanh `contact_sheet.jpg`, loại bỏ ngay clip mờ, chói nắng hoặc frame trùng.
 - **Phút 20–25 (Tạo task CVAT):**
@@ -79,10 +79,10 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 ---
 
 ### 10:20–10:35 (15′) · Task 2: Chọn và đánh giá Pre-label
-- **Mem 3 + Mem 1:** Chọn 1 model pre-label (hoặc dùng pre-label dự phòng của lớp) chạy trên **1 clip riêng có giao lộ** (20 frame), import vào CVAT.
+- **Mem 3 + Mem 1:** Chọn 1 model pre-label chạy trên **1 clip riêng có giao lộ** (20 frame), import vào CVAT. Nếu model không chạy được, đổi sang model nhẹ hơn chạy được trên CPU (ví dụ YOLO bản nhỏ nhất) hoặc gán tay clip đó và ghi rõ trong báo cáo.
 - **Cả nhóm:** Review **10 track đầu tiên**, sửa xong export XML và chạy:
   ```bash
-  python scripts/prelabel_acceptance.py --prelabel cvat_export/prelabel.xml --edited cvat_export/edited.xml --limit 10
+  python code/prelabel_acceptance.py --prelabel cvat_export/prelabel.xml --edited cvat_export/edited.xml --limit 10
   ```
 - **Mem 5:** Ghi kết quả giữ / sửa / xoá / bỏ sót, số ID switch trước khi sửa và **3 chỗ model bỏ sót trên cảnh Việt Nam** vào `prelabel_report.md`. Chốt dùng model hay gán tay cho Round 1.
 
@@ -95,7 +95,7 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
   3. Dùng **keyframe + nội suy (interpolation)** của CVAT, chỉ sửa frame lệch; đánh dấu `occluded` khi bị che; đổi `color` đèn đúng tại frame đổi thật.
   4. Export định dạng **CVAT for video 1.1** vào `cvat_export/` (ví dụ `teamA_c01_ann1.xml`) và tự kiểm bằng:
      ```bash
-     python scripts/check_tracks.py --xml cvat_export/teamA_c01_ann1.xml
+     python code/check_tracks.py --xml cvat_export/teamA_c01_ann1.xml
      ```
 - **Mem 4 (Reviewer) & Mem 5 (Guideline owner):** Gán xong clip riêng của mình (`c09`, `c10`), sau đó **Mem 4** kiểm chéo các clip riêng đã xong của Mem 1–3 và ghi lỗi vào `qc2_sheet.csv`.
 
@@ -104,8 +104,8 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 ### 11:05–11:20 (15′) · Task 4: Đo đồng thuận v0 (IAA)
 - **Mem 4 + Mem 1:** Chạy `iaa_video.py` trên 2 overlap clip:
   ```bash
-  python scripts/iaa_video.py --xmls cvat_export/teamA_c01_ann1.xml cvat_export/teamA_c01_ann2.xml cvat_export/teamA_c01_ann3.xml
-  python scripts/iaa_video.py --xmls cvat_export/teamA_c02_ann1.xml cvat_export/teamA_c02_ann2.xml cvat_export/teamA_c02_ann3.xml
+  python code/iaa_video.py --xmls cvat_export/teamA_c01_ann1.xml cvat_export/teamA_c01_ann2.xml cvat_export/teamA_c01_ann3.xml
+  python code/iaa_video.py --xmls cvat_export/teamA_c02_ann1.xml cvat_export/teamA_c02_ann2.xml cvat_export/teamA_c02_ann3.xml
   ```
 - **Mem 5:** Điền số liệu v0 (F1, độ lệch polyline, Cohen's kappa, ID switch, flicker) vào tab *Bảng đồng thuận* trên Google Sheet lớp và `iaa_report.md`.
 - **Cả nhóm:** Chọn **3 điểm đồng thuận thấp nhất** làm đầu vào cho Task 5.
@@ -138,8 +138,8 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
   - **Mem 2:** Lấy mẫu **≥ 60 nhãn** từ các clip riêng, chấm theo Phiếu QC 2 mở rộng (`QC1-01…12`, `QC2-13…20`, `QCV-21…24`), ghi vào `qc2_sheet.csv`.
   - **Mem 1 + Mem 2:** Kiểm tra toàn bộ `sources.csv`, `frames/` theo `QCD-25…27` và so với team-gold:
     ```bash
-    python scripts/check_dataset.py --sources sources.csv --frames-dir frames
-    python scripts/gold_compare.py --gold cvat_export/teamA_c01_gold.xml --ann cvat_export/teamA_c01_ann1.xml --qc-csv qc2_sheet.csv --samples 60
+    python code/check_dataset.py --sources sources.csv --frames-dir frames
+    python code/gold_compare.py --gold cvat_export/teamA_c01_gold.xml --ann cvat_export/teamA_c01_ann1.xml --qc-csv qc2_sheet.csv --samples 60
     ```
 - **Quyết định (4′):** **Mem 3 (Guideline owner mới)** tổng hợp số liệu và viết memo 5 dòng vào `decision.md` (`Release / Hold / Rework`).
 
@@ -173,3 +173,4 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 - [ ] `edge_cases.csv` (≥ 5 ca) + mã các form đã gửi (≥ 3)
 - [ ] `qc2_sheet.csv` (mẫu ≥ 60 nhãn + mã QCD) + `decision.md` (memo 5 dòng)
 - [ ] `present.pdf` (đủ 5 slide, ảnh đã làm mờ biển số/mặt người/GPS)
+- [ ] `code/` (toàn bộ code trong thư mục `code/`, đã test `python code/test_examples.py`)

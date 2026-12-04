@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Cut 4-second clips (5 fps = 20 JPG frames, 1280px wide) from sources.csv and build contact_sheet.jpg."""
 
+from __future__ import annotations
+
 import argparse
 import csv
 import subprocess

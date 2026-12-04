@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Check video track quality rules QCV-21..24 on a CVAT for video 1.1 XML file."""
 
+from __future__ import annotations
+
 import argparse
 import math
 from pathlib import Path

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Compare pre-label CVAT XML against edited CVAT XML and count accept/edit/delete/missed tracks."""
 
+from __future__ import annotations
+
 import argparse
 from pathlib import Path
 
