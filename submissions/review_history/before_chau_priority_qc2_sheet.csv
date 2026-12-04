@@ -1,0 +1,68 @@
+clip_id,frame,track_id,code,severity,description,checked_by
+c01,,,QCD-25,nang,Có URL video gốc nhưng không có giấy phép/đồng ý sử dụng theo xác nhận nhóm. Giữ QCD-25; không đánh dấu nguồn hợp lệ hoặc Release.,Vu Minh Chau
+c02,,,QCD-25,nang,Có URL video gốc nhưng không có giấy phép/đồng ý sử dụng theo xác nhận nhóm. Giữ QCD-25; không đánh dấu nguồn hợp lệ hoặc Release.,Vu Minh Chau
+c07,,,QCD-25,none,Đã xác nhận giấy phép YouTube Creative Commons ngày 04/12/2026.,Vu Minh Chau
+c08,,,QCD-25,none,Đã xác nhận giấy phép YouTube Creative Commons ngày 04/12/2026.,Vu Minh Chau
+"c07,c08",,,QCD-27,none,Đã xác nhận đủ frame c07–c08 và đã kiểm ngày 04/12/2026.,Vu Minh Chau
+c05,,,QCD-25,none,"Đã có URL, ghi nhận giấy phép CC Attribution trong sources.txt của dashcam_fast.zip và bản kiểm metadata yt-dlp; minh chứng tại source_evidence/. Đã xác nhận mốc đầu preview: 04:45 (c05), 13:30 (c06); cộng vị trí trong preview thành mốc clip gốc 05:28 và 13:56. Mốc dựa trên xác nhận người dùng, không phải đo kiểm lại video.",
+c06,,,QCD-25,none,"Đã có URL, ghi nhận giấy phép CC Attribution trong sources.txt của dashcam_fast.zip và bản kiểm metadata yt-dlp; minh chứng tại source_evidence/. Đã xác nhận mốc đầu preview: 04:45 (c05), 13:30 (c06); cộng vị trí trong preview thành mốc clip gốc 05:28 và 13:56. Mốc dựa trên xác nhận người dùng, không phải đo kiểm lại video.",
+c05,0,0,QC1-08,none,Mẫu 1/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/01.jpg,Vũ Minh Châu
+c05,8,0,QC1-08,none,Mẫu 2/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/02.jpg,Vũ Minh Châu
+c05,13,0,QC1-08,none,Mẫu 3/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/03.jpg,Vũ Minh Châu
+c05,0,1,QC1-08,none,Mẫu 4/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/04.jpg,Vũ Minh Châu
+c05,5,1,QC1-08,none,Mẫu 5/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/05.jpg,Vũ Minh Châu
+c05,14,1,QC1-08,none,Mẫu 6/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/06.jpg,Vũ Minh Châu
+c05,19,1,QC1-08,none,Mẫu 7/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/07.jpg,Vũ Minh Châu
+c05,4,2,QC1-08,none,Mẫu 8/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/08.jpg,Vũ Minh Châu
+c05,8,2,QC1-08,none,Mẫu 9/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/09.jpg,Vũ Minh Châu
+c05,15,2,QC1-08,none,Mẫu 10/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/10.jpg,Vũ Minh Châu
+c05,0,3,QC1-08,none,Mẫu 11/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/11.jpg,Vũ Minh Châu
+c05,6,3,QC1-08,none,Mẫu 12/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/12.jpg,Vũ Minh Châu
+c05,10,3,QC1-08,none,Mẫu 13/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/13.jpg,Vũ Minh Châu
+c05,0,4,QC1-08,none,Mẫu 14/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/14.jpg,Vũ Minh Châu
+c05,5,4,QC1-08,none,Mẫu 15/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/15.jpg,Vũ Minh Châu
+c05,14,4,QC1-08,none,Mẫu 16/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/16.jpg,Vũ Minh Châu
+c05,19,4,QC1-08,none,Mẫu 17/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/17.jpg,Vũ Minh Châu
+c05,5,5,QC1-08,none,Mẫu 18/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/18.jpg,Vũ Minh Châu
+c05,10,5,QC1-08,none,Mẫu 19/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/19.jpg,Vũ Minh Châu
+c05,19,5,QC1-08,none,Mẫu 20/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/20.jpg,Vũ Minh Châu
+c05,0,6,QC1-09,none,Mẫu 21/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/21.jpg,Vũ Minh Châu
+c05,12,6,QC1-09,none,Mẫu 22/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/22.jpg,Vũ Minh Châu
+c05,15,6,QC1-09,none,Mẫu 23/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/23.jpg,Vũ Minh Châu
+c05,0,7,QC1-09,none,Mẫu 24/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/24.jpg,Vũ Minh Châu
+c05,2,7,QC1-09,none,Mẫu 25/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/25.jpg,Vũ Minh Châu
+c05,17,7,QC1-09,none,Mẫu 26/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/26.jpg,Vũ Minh Châu
+c05,19,7,QC1-09,none,Mẫu 27/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/27.jpg,Vũ Minh Châu
+c05,5,8,QC1-04,none,"Mẫu 28/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/28.jpg",Vũ Minh Châu
+c05,10,8,QC1-04,none,"Mẫu 29/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/29.jpg",Vũ Minh Châu
+c05,19,8,QC1-04,none,"Mẫu 30/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/30.jpg",Vũ Minh Châu
+c05,0,9,QC1-04,none,"Mẫu 31/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/31.jpg",Vũ Minh Châu
+c05,5,9,QC1-04,none,"Mẫu 32/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/32.jpg",Vũ Minh Châu
+c05,8,9,QC1-04,none,"Mẫu 33/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/33.jpg",Vũ Minh Châu
+c05,14,10,,none,"Mẫu 34/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/34.jpg",Vũ Minh Châu
+c05,15,10,,none,"Mẫu 35/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/35.jpg",Vũ Minh Châu
+c05,18,10,,none,"Mẫu 36/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/36.jpg",Vũ Minh Châu
+c05,19,10,,none,"Mẫu 37/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/37.jpg",Vũ Minh Châu
+c05,16,11,,none,"Mẫu 38/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/38.jpg",Vũ Minh Châu
+c05,17,11,,none,"Mẫu 39/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/39.jpg",Vũ Minh Châu
+c05,19,11,,none,"Mẫu 40/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/40.jpg",Vũ Minh Châu
+c06,0,0,QC1-09,none,Mẫu 41/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/41.jpg,Vũ Minh Châu
+c06,5,0,QC1-09,none,Mẫu 42/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/42.jpg,Vũ Minh Châu
+c06,10,0,QC1-09,none,Mẫu 43/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/43.jpg,Vũ Minh Châu
+c06,14,0,QC1-09,none,Mẫu 44/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/44.jpg,Vũ Minh Châu
+c06,19,0,QC1-09,none,Mẫu 45/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/45.jpg,Vũ Minh Châu
+c06,0,1,QC1-04,none,"Mẫu 46/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/46.jpg",Vũ Minh Châu
+c06,5,1,QC1-04,none,"Mẫu 47/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/47.jpg",Vũ Minh Châu
+c06,10,1,QC1-04,none,"Mẫu 48/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/48.jpg",Vũ Minh Châu
+c06,14,1,QC1-04,none,"Mẫu 49/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/49.jpg",Vũ Minh Châu
+c06,19,1,QC1-04,none,"Mẫu 50/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/50.jpg",Vũ Minh Châu
+c06,0,2,QC1-04,none,"Mẫu 51/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/51.jpg",Vũ Minh Châu
+c06,5,2,QC1-04,none,"Mẫu 52/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/52.jpg",Vũ Minh Châu
+c06,10,2,QC1-04,none,"Mẫu 53/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/53.jpg",Vũ Minh Châu
+c06,14,2,QC1-04,none,"Mẫu 54/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/54.jpg",Vũ Minh Châu
+c06,19,2,QC1-04,none,"Mẫu 55/60; Đạt theo kết quả kiểm của Vũ Minh Châu, do Nguyễn Mạnh Dũng xác nhận ngày 04/12/2026; ảnh đối chiếu: raw/qa_private/55.jpg",Vũ Minh Châu
+c06,11,3,QC1-09,none,Mẫu 56/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/56.jpg,Vũ Minh Châu
+c06,13,3,QC1-09,none,Mẫu 57/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/57.jpg,Vũ Minh Châu
+c06,15,3,QC1-09,none,Mẫu 58/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/58.jpg,Vũ Minh Châu
+c06,17,3,QC1-09,none,Mẫu 59/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/59.jpg,Vũ Minh Châu
+c06,19,3,QC1-09,none,Mẫu 60/60; Không ghi nhận lỗi trong mẫu kiểm; người duyệt: Vũ Minh Châu; ảnh đối chiếu: raw/qa_private/60.jpg,Vũ Minh Châu

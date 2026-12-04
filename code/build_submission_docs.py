@@ -48,14 +48,14 @@ Ngày: 04/12/2026. Nhóm tự thảo luận và thống nhất nội bộ; chưa
 1. Dùng Track và keyframe nội suy. Giữ ID cho cùng đối tượng vật lý xuyên suốt clip; không xoá rồi tạo lại ID để sửa hình.
 2. EC-03 c02: bỏ phần lane bị che, không nội suy vẽ xuyên vùng không nhìn thấy. Với đối tượng khác bị che tạm: giữ ID và bật occluded; kiểm hình nội suy, không tạo polyline có hai điểm trùng nhau.
 3. Đối tượng ra khỏi khung hoặc biến mất đến hết clip: bật outside tại frame đầu tiên biến mất. EC-06 c10: lane bị che đến hết clip, đặt outside từ frame 6.
-4. EC-01: lane tách theo từng đoạn vạch vật lý, mỗi đoạn có track riêng và giữ ID qua thời gian. EC-04: tách crosswalk bị che thành các mảnh nhìn thấy. EC-05: bỏ đèn quá xa tại c09 f14. Nhóm xác nhận đã đối chiếu XML và kiểm đạt cả 6 ca.
+4. EC-01: lane tách theo từng đoạn vạch vật lý, mỗi đoạn có track riêng và giữ ID qua thời gian. EC-04: tách crosswalk bị che thành các mảnh nhìn thấy. EC-05: bỏ đèn quá xa tại c09 f14. Quy tắc nhóm đã chốt; reviewer chưa xác nhận c01 và còn lỗi QA.
 5. Thuộc tính mutable chỉ đổi khi đối tượng thay đổi thật. Kiểm lại mẫu A-B-A; dùng unknown khi không đọc được, không đoán màu đèn.
 
 ## 4. Không gán và kiểm tra cuối
-Không gán xe, người, chữ in trên video, GPS, logo, capo, kính bẩn hoặc phản chiếu. Ảnh minh chứng phải che mặt, biển số và GPS. Kiểm đủ frame, track ngắn, ID, occluded/outside và thuộc tính trước khi xuất XML. Team-gold c01/c02 dùng XML v1 cuối của Dũng theo xác nhận Châu đã chốt.
+Không gán xe, người, chữ in trên video, GPS, logo, capo, kính bẩn hoặc phản chiếu. Ảnh minh chứng phải che mặt, biển số và GPS. Kiểm đủ frame, track ngắn, ID, occluded/outside và thuộc tính trước khi xuất XML. c02 gold được Châu xác nhận; c01 là bản tham chiếu Dũng, chưa được reviewer chốt.
 
 ## 5. Phạm vi áp dụng
-Thay đổi chi tiết nằm trong changelog.md. Nhóm đã chốt quy tắc cho cả 6 ca EC-01 đến EC-06; nhóm xác nhận đã đối chiếu XML và kiểm đạt. Chưa gửi form coach. QA 60 nhãn c05/c06 đạt theo phiếu kiểm; kết quả này không xoá bất đồng IAA ở c01/c02.
+Thay đổi chi tiết nằm trong changelog.md. Nhóm đã chốt quy tắc cho cả 6 ca EC-01 đến EC-06; ưu tiên review Châu: c01 chưa xác nhận, còn lỗi QA chưa xử lý. Chưa gửi form coach. QA 60 mẫu c03-c10 có 1 lỗi chính và 4 ghi nhận nhẹ theo Châu; kết quả này không xoá bất đồng IAA ở c01/c02.
 '''
 
 CHANGELOG = '''# Changelog v0 - v1, Nhóm S
@@ -68,11 +68,11 @@ Ngày: 04/12/2026. Cơ sở: nhóm tự bàn guideline, XML v0/v1 và kết qu�
 | 02 | EC-01/03, c01 f6/f8 và c02 f8/f9 | Phân biệt occluded với outside; tránh polyline suy biến; kiểm frame nội suy | c01 Sơn-Dũng lệch 10,49 thành 10,36 px, vẫn trên mục tiêu 5 px; c02 chưa ghép được lane | Chưa gửi form; thống nhất nội bộ |
 | 03 | c02, traffic_sign.group | Chỉ chọn chi_dan khi đủ căn cứ; giữ unknown nếu chưa rõ | Bản cuối Sơn-Dũng vẫn kappa group 0,000; chưa giải quyết bất đồng này | Chưa gửi form; thống nhất nội bộ |
 
-| 04 | EC-01/03 | Lane tách từng đoạn; bỏ phần lane bị che tại c02 | Nhóm xác nhận đã đối chiếu và kiểm đạt; chưa có phép đo IAA mới | Chưa gửi form; thống nhất nội bộ |
-| 05 | EC-04/05 | Tách mảnh crosswalk; bỏ đèn quá xa c09 f14 | EC-05 đã xoá track đèn 3; nhóm xác nhận EC-04 đã kiểm đạt | Chưa gửi form; thống nhất nội bộ |
+| 04 | EC-01/03 | Lane tách từng đoạn; bỏ phần lane bị che tại c02 | Reviewer chưa chốt c01; chưa có phép đo IAA mới | Chưa gửi form; thống nhất nội bộ |
+| 05 | EC-04/05 | Tách mảnh crosswalk; bỏ đèn quá xa c09 f14 | EC-05 đã xoá track đèn 3; EC-04 theo kết luận nhóm; không thay thế review QA | Chưa gửi form; thống nhất nội bộ |
 | 06 | EC-06 | Lane c10 bị che đến hết clip: outside từ frame 6 | Đã đặt outside=1 tại f6 của track 2, bỏ các hình f7-f19 | Chưa gửi form; thống nhất nội bộ |
 
-Không thay đổi Round 1 XML gốc. Bản v1 và team-gold nằm trong cvat_export/. Đã sửa XML EC-05/06, ghi log tại qc_fixes_c09_c10.json. Nhóm xác nhận đã đối chiếu và kiểm đạt cả 6 ca ngày 04/12/2026; đóng theo xác nhận nhóm, không phải phép đo IAA mới. Không tự ghi approved của coach.
+Không thay đổi Round 1 XML gốc. Bản v1 và team-gold nằm trong cvat_export/. Đã sửa XML EC-05/06, ghi log tại qc_fixes_c09_c10.json. Ưu tiên review Châu: c01 chưa chốt gold, còn lỗi QA. Quy tắc nhóm và số đo IAA được giữ để đối chiếu. Không tự ghi approved của coach.
 '''
 
 
@@ -155,7 +155,7 @@ def slides():
     c.showPage()
     slide(c, 2, 'Quy trình và phân vai', 'Mỗi người gán clip riêng, ba annotator gán độc lập c01/c02')
     y = 418
-    for text in ['Sơn: Data Lead và annotator 1. Châu: annotator 2, c03/c04. Dũng: annotator 3, c05/c06.', 'Minh: QA Round 1 và c07/c08. Đạt: guideline Round 1 và c09/c10.', 'Round 1: chuẩn bị nguồn, thử pre-label, gán độc lập và ghi ca khó. Giữ XML gốc để đo IAA.', 'Round 2: nhóm thống nhất quy tắc, sửa nhãn và xuất v1. Châu chốt team-gold theo XML cuối của Dũng.', 'Châu duyệt mẫu 60 nhãn c05/c06. Dũng tổng hợp quyết định và báo cáo. Các XML hiện có được nhóm xác nhận là bản cuối.']:
+    for text in ['Sơn: Data Lead và annotator 1. Châu: annotator 2, c03/c04. Dũng: annotator 3, c05/c06.', 'Minh: QA Round 1 và c07/c08. Đạt: guideline Round 1 và c09/c10.', 'Round 1: chuẩn bị nguồn, thử pre-label, gán độc lập và ghi ca khó. Giữ XML gốc để đo IAA.', 'Round 2: nhóm thống nhất quy tắc, sửa nhãn và xuất v1. Châu xác nhận c02 gold. c01 chưa được reviewer chốt.', 'Châu kiểm 60 mẫu c03-c10: 1 lỗi chính, 4 ghi nhận nhẹ. Dũng tổng hợp quyết định và báo cáo. Các XML hiện có được nhóm xác nhận là bản cuối.']:
         y = put(c, text, 42, y)
     c.showPage()
     slide(c, 3, 'Đồng thuận v0 và v1', 'So sánh đủ ba cặp trên c01/c02; bảng dưới là cặp Sơn-Dũng')
@@ -170,16 +170,16 @@ def slides():
     y=put(c,'EC-02 / c01 f5: vạch đứt bị che gây khác style',42,418,bold=True)
     y=put(c,'Thống nhất đọc style từ vạch thật, không đổi dashed thành solid vì xe che. Kappa style Sơn-Dũng tăng từ 0 lên 1.',42,y)
     y=put(c,'EC-01/03 / c01-c02: che tạm và tách/nối lane',42,y,bold=True)
-    y=put(c,'Nhóm chốt tách lane theo từng đoạn và bỏ phần lane bị che tại c02. c01 hiện lệch 10,36 px là số đo trước kết luận mới; nhóm xác nhận đã đối chiếu XML và kiểm đạt, chưa có phép đo IAA mới.',42,y)
-    y=put(c,'Đã chốt 6 ca: crosswalk tách mảnh, bỏ đèn quá xa, lane c10 outside từ f6. Nhóm xác nhận đã đối chiếu XML và kiểm đạt cả 6 ca. Chưa gửi ≥3 form theo HTML.',42,y,color='#A62D25',size=16)
+    y=put(c,'Nhóm chốt tách lane theo từng đoạn và bỏ phần lane bị che tại c02. c01 hiện lệch 10,36 px là số đo trước kết luận mới; reviewer chưa chốt c01 gold. Giữ nguyên số đo IAA, không suy ra đã đạt hình học.',42,y)
+    y=put(c,'Đã chốt 6 ca: crosswalk tách mảnh, bỏ đèn quá xa, lane c10 outside từ f6. Quy tắc nhóm đã chốt; reviewer chưa xác nhận c01 và còn lỗi QA. Chưa gửi ≥3 form theo HTML.',42,y,color='#A62D25',size=16)
     put(c,'Nguồn: edge_cases.csv, changelog.md và XML v0/v1. Không dùng ảnh frame có mặt/biển số.',42,y,size=11)
     c.showPage()
-    slide(c,5,'Quyết định hiện tại: Hold','QA 60 nhãn clip riêng không ghi nhận lỗi, nhưng hồ sơ nguồn còn thiếu')
-    y=put(c,'QA: 60 mẫu từ c05/c06, không ghi nhận lỗi (0/60). Người duyệt: Vũ Minh Châu; nhóm đã xác nhận 23 mẫu chờ trước đó đạt.',42,418)
-    y=put(c,'Hold do c01/c02 không có giấy phép/đồng ý sử dụng. Nhóm dùng thảo luận nội bộ thay form. Nhóm đã xác nhận đối chiếu XML và kiểm đạt 6 ca.',42,y,bold=True)
-    y=put(c,'Để hoàn tất: bổ sung quyền sử dụng c01/c02. Nhóm dùng thảo luận nội bộ thay form; lưu kết quả kiểm cùng số đo IAA hiện có.',42,y)
+    slide(c,5,'Quyết định hiện tại: Hold','Theo review Châu: còn lỗi QA, c01 chưa chốt gold và c01/c02 thiếu giấy phép')
+    y=put(c,'QA Châu: 60 mẫu c03-c10. Lỗi chính 1/60 = 1,67%: c08 crosswalk sai kiểu hình. Có thêm 4 ghi nhận nhẹ về track, hình học và thuộc tính.',42,418)
+    y=put(c,'Hold: c01/c02 không có giấy phép; c01 gold chưa chốt và các lỗi QA chưa xử lý. c02 gold được Châu xác nhận. Nhóm dùng thảo luận nội bộ thay form.',42,y,bold=True)
+    y=put(c,'Tiếp theo: sửa crosswalk c08, xử lý 4 ghi nhận nhẹ, chốt c01 với Châu và kiểm lại mẫu sau sửa c09/c10.',42,y)
     y=put(c,'Bài học: thống nhất cách tách/nối đoạn vạch trước khi gán. Kappa thuộc tính cao chưa bảo đảm hình học đồng thuận.',42,y)
-    put(c,'Nguồn: qc2_sheet.csv, decision.md, sources.csv. Kết quả 0/60 chỉ áp dụng cho mẫu kiểm.',42,y,size=11)
+    put(c,'Nguồn: qc2_sheet.csv, decision.md, sources.csv. Số liệu và mức lỗi giữ theo reviewer, chưa tái kiểm sau sửa.',42,y,size=11)
     c.save()
 
 

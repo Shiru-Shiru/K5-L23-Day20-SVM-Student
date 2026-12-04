@@ -1,6 +1,6 @@
 # Báo cáo Lab Day 20 - Nhóm S
 
-Ngày cập nhật: 04/12/2026. Quyết định hiện tại: **Hold**. Đã hoàn thiện tài liệu và xuất PDF; còn quyền sử dụng c01/c02. Nhóm xác nhận đã đối chiếu XML và kiểm đạt 6 ca.
+Ngày cập nhật: 04/12/2026. Quyết định hiện tại: **Hold**. Đã hoàn thiện tài liệu và xuất PDF; còn quyền sử dụng c01/c02. Ưu tiên kết luận reviewer Châu; còn lỗi QA và c01 chưa chốt gold.
 
 ## 1. Phân công
 
@@ -39,34 +39,20 @@ Tỉ lệ xoá 100% theo phép ghép track của script. Track không khớp kh�
 
 Hai clip chỉ có 5 và 7 track pre-label, chưa đạt yêu cầu kiểm 10 track trên một clip.
 
-## 4. Guideline và ca khó
+## 4. Guideline và reviewer
 
-Đã hoàn thiện guideline_v1.md, changelog.md và PDF v0/v1. V1 làm rõ tim vạch, style, occluded/outside, hình nội suy và nhóm biển báo. Nhóm tự bàn và thống nhất nội bộ; chưa gửi form, không ghi coach duyệt qua form.
+Đã có guideline v0/v1 PDF và changelog. Nhóm dùng thảo luận nội bộ thay form. Các quyết định quy tắc của nhóm không tự thay thế kết quả kiểm nhãn của reviewer.
 
-Changelog ghi các thay đổi nội bộ, bao gồm: lane.style c01; occluded/outside và hình học; traffic_sign.group c02. Mã CR trong script cũ không phải mã form thật. edge_cases.csv có 6 ca; Nhóm xác nhận đã đối chiếu XML và kiểm đạt cả 6 ca; đã đóng theo xác nhận trong edge_cases.csv.
+## Kết luận chính theo review của Châu
 
-## 5. IAA và team-gold
+Ưu tiên review commit c20bff4 theo yêu cầu nhóm. Team-gold c02 đã được Châu xác nhận đồng thuận với Châu v0 và Dũng v1. Team-gold c01 hiện chỉ là bản tham chiếu của Dũng, CHƯA được Châu xác nhận adjudication; cần đối chiếu từng frame trước khi dùng làm gold đã duyệt. Không xoá hoặc thay XML gốc để làm tăng đồng thuận.
 
-Đã tính đủ ba cặp Sơn–Châu, Sơn–Dũng, Châu–Dũng trên c01/c02 ở cả v0 và v1. Bảng đầy đủ ở iaa_report.md; đầu vào và SHA256 ở iaa_round1/ và iaa_round2/.
+Phiếu QA chính dùng 60 mẫu c03-c10 của Châu: 1 lỗi chính QC1-02 ở c08 f5 track 9 (crosswalk xuất polyline thay vì polygon), tương ứng 1/60 = 1,67%. Có thêm 4 ghi nhận nhẹ: c05 track 7 ngoài/che tạm (2 đoạn), c04 lane track 1 trượt đỉnh f18-f19, c07 traffic_light track 28 chỉ một frame và thiếu color. Giữ mã/mức lỗi theo reviewer; chưa tự đổi mức hoặc đóng lỗi. Những ghi nhận này không được xoá bởi xác nhận 6 ca EC trước đó.
 
-Cặp Sơn–Dũng: F1 c01 0.205 thành 0.217, lệch lane 10.49 thành 10.36 px, kappa style 0 thành 1. c02 F1 0.615 thành 0.610, không có lane ghép được, kappa group 1 thành 0. Lane chưa đạt mục tiêu ≤5 px. N/A không có nghĩa là lệch 0 px. ID switch 0 là số đếm của script, cần đọc cùng kiểm hình.
+Đã sửa XML EC-05/06 ở c09/c10 sau bản review. Các mẫu c10 track 2 f12/f15 trong phiếu Châu là kết quả trước sửa, chưa phải kiểm lại bản XML mới. Giữ nguyên dấu vết review, không đánh dấu đã tái kiểm.
 
-Châu chốt team-gold theo XML v1 cuối của Dũng, theo xác nhận nhóm. Giữ nguyên XML gốc Round 1. V1 Châu dùng file không hậu tố v1, theo xác nhận đây là bản cuối.
+## 5. IAA và hồ sơ
 
-## 6. QA và quyết định
+Bảng đủ ba cặp trên c01/c02 ở cả v0/v1 nằm trong iaa_report.md; log và SHA256 giữ nguyên. Kappa style c01 tăng lên 1 nhưng độ lệch hình học Sơn-Dũng còn 10,36 px. c02 không có lane ghép với Sơn nên phải đọc là N/A, không phải lệch 0 px.
 
-qc2_sheet.csv có 60 mẫu từ clip riêng c05/c06, người duyệt Vũ Minh Châu. Không ghi nhận lỗi (0/60); nhóm xác nhận 23 mẫu chờ trước đó đạt. Tỉ lệ chỉ áp dụng cho mẫu kiểm. 60 dòng overlap c01 giữ riêng tại qc_overlap_review.csv, không cộng vào mẫu clip riêng.
-
-Đã đóng ghi nhận thiếu nguồn c05/c06 và thiếu frame c07/c08. c01/c02 vẫn thiếu giấy phép/đồng ý sử dụng. Hold theo decision.md; không kết luận Release từ riêng QA 0/60.
-
-## 7. Hồ sơ và việc còn lại
-
-Đã có guideline_v0.pdf, guideline_v1.pdf, present.pdf (5 slide), changelog, XML pre-label khôi phục và log đối chiếu. Tái tạo PDF bằng python code/build_submission_docs.py (reportlab, PyMuPDF và Arial trên Windows).
-
-Còn cần nhóm xử lý: quyền sử dụng c01/c02; nhóm dùng thảo luận nội bộ thay form; lưu xác nhận đã kiểm đạt 6 ca; IAA hiện có vẫn giữ nguyên. Nộp gói frame/contact sheet qua Drive nhóm; mỗi người tự làm Exit ticket/Retro. Chưa xác nhận nộp Drive/LMS.
-
-## Sửa XML theo kết luận EC-05/06
-
-Đã xoá traffic_light track 3 của c09; đặt outside=1 tại frame 6 của lane track 2 c10 và bỏ các hình sau đó. Các track khác giữ nguyên; kiểm XML đạt. Log và SHA256 ở qc_fixes_c09_c10.json; bản gốc ở raw/c09_c10_before_edge_fixes/. Chưa nhập lại CVAT. Nhóm xác nhận cả 6 ca đã đối chiếu XML và kiểm đạt. IAA đã đo vẫn giữ nguyên, không suy ra các chỉ số tự cải thiện từ xác nhận này.
-
-Review bổ sung của Châu tại commit c20bff4 được giữ nguyên trong review_history/. Các ghi nhận QCV bổ sung trong review đó chưa có kết quả xử lý riêng; không coi là đã đóng chỉ vì 6 ca EC đã được xác nhận đạt.
+Hồ sơ có đủ 200 frame, contact sheet, XML, PDF guideline, slide 5 trang, log tái tính pre-label. Quyết định Hold theo decision.md. Frame/contact sheet gửi Drive; chưa xác nhận nộp Drive/LMS. Bản review gốc và hồ sơ trước khi ưu tiên Châu giữ tại review_history/.

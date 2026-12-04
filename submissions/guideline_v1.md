@@ -18,11 +18,11 @@ Ngày: 04/12/2026. Nhóm tự thảo luận và thống nhất nội bộ; chưa
 1. Dùng Track và keyframe nội suy. Giữ ID cho cùng đối tượng vật lý xuyên suốt clip; không xoá rồi tạo lại ID để sửa hình.
 2. EC-03 c02: bỏ phần lane bị che, không nội suy vẽ xuyên vùng không nhìn thấy. Với đối tượng khác bị che tạm: giữ ID và bật occluded; kiểm hình nội suy, không tạo polyline có hai điểm trùng nhau.
 3. Đối tượng ra khỏi khung hoặc biến mất đến hết clip: bật outside tại frame đầu tiên biến mất. EC-06 c10: lane bị che đến hết clip, đặt outside từ frame 6.
-4. EC-01: lane tách theo từng đoạn vạch vật lý, mỗi đoạn có track riêng và giữ ID qua thời gian. EC-04: tách crosswalk bị che thành các mảnh nhìn thấy. EC-05: bỏ đèn quá xa tại c09 f14. Nhóm xác nhận đã đối chiếu XML và kiểm đạt cả 6 ca.
+4. EC-01: lane tách theo từng đoạn vạch vật lý, mỗi đoạn có track riêng và giữ ID qua thời gian. EC-04: tách crosswalk bị che thành các mảnh nhìn thấy. EC-05: bỏ đèn quá xa tại c09 f14. Quy tắc nhóm đã chốt; reviewer chưa xác nhận c01 và còn lỗi QA.
 5. Thuộc tính mutable chỉ đổi khi đối tượng thay đổi thật. Kiểm lại mẫu A-B-A; dùng unknown khi không đọc được, không đoán màu đèn.
 
 ## 4. Không gán và kiểm tra cuối
-Không gán xe, người, chữ in trên video, GPS, logo, capo, kính bẩn hoặc phản chiếu. Ảnh minh chứng phải che mặt, biển số và GPS. Kiểm đủ frame, track ngắn, ID, occluded/outside và thuộc tính trước khi xuất XML. Team-gold c01/c02 dùng XML v1 cuối của Dũng theo xác nhận Châu đã chốt.
+Không gán xe, người, chữ in trên video, GPS, logo, capo, kính bẩn hoặc phản chiếu. Ảnh minh chứng phải che mặt, biển số và GPS. Kiểm đủ frame, track ngắn, ID, occluded/outside và thuộc tính trước khi xuất XML. c02 gold được Châu xác nhận; c01 là bản tham chiếu Dũng, chưa được reviewer chốt.
 
 ## 5. Phạm vi áp dụng
-Thay đổi chi tiết nằm trong changelog.md. Nhóm đã chốt quy tắc cho cả 6 ca EC-01 đến EC-06; nhóm xác nhận đã đối chiếu XML và kiểm đạt. Chưa gửi form coach. QA 60 nhãn c05/c06 đạt theo phiếu kiểm; kết quả này không xoá bất đồng IAA ở c01/c02.
+Thay đổi chi tiết nằm trong changelog.md. Nhóm đã chốt quy tắc cho cả 6 ca EC-01 đến EC-06; ưu tiên review Châu: c01 chưa xác nhận, còn lỗi QA chưa xử lý. Chưa gửi form coach. QA 60 mẫu c03-c10 có 1 lỗi chính và 4 ghi nhận nhẹ theo Châu; kết quả này không xoá bất đồng IAA ở c01/c02.

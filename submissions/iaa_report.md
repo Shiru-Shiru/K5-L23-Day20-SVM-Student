@@ -1,6 +1,6 @@
 # Báo cáo đồng thuận (IAA) — Nhóm S
 
-Ngày cập nhật: 04/12/2026. Các XML hiện có được xác nhận là bản cuối. Round 2 dùng XML v1 của Sơn và Dũng; Châu dùng bản không hậu tố v1 theo xác nhận bản cuối. Team-gold c01–c02 lấy nguyên bản XML v1 của Dũng, theo xác nhận Châu đã chốt.
+Ngày cập nhật: 04/12/2026. Các XML hiện có được xác nhận là bản cuối. Round 2 dùng XML v1 của Sơn và Dũng; Châu dùng bản không hậu tố v1 theo xác nhận bản cuối. Ưu tiên review Châu: c02 gold được xác nhận; c01 gold chưa được adjudicate, chỉ là bản tham chiếu Dũng.
 
 ## Round 1
 
@@ -28,4 +28,12 @@ Kết quả và đầu vào Round 1 được giữ tại `iaa_round1/`. Không t
 
 Tính bằng `code/iaa_video.py`, IoU ≥0,5 và ngưỡng ghép polyline 15 px. Mục tiêu độ lệch của bài là ≤5 px. N/A nghĩa là không có lane được ghép, không phải sai lệch 0 px. ID switches là số đếm của script, cần đọc cùng kết quả kiểm hình. Đầu vào và SHA256 nằm trong `iaa_round2/all_pairs_final.json`.
 
-QA 60 nhãn riêng c05–c06 không ghi nhận lỗi theo phiếu đã duyệt. Kết quả này không xóa các bất đồng IAA trên c01–c02.
+QA dùng phiếu 60 mẫu c03-c10 của Châu: 1 lỗi chính và 4 ghi nhận nhẹ; xem qc2_sheet.csv.
+
+## Kết luận chính theo review của Châu
+
+Ưu tiên review commit c20bff4 theo yêu cầu nhóm. Team-gold c02 đã được Châu xác nhận đồng thuận với Châu v0 và Dũng v1. Team-gold c01 hiện chỉ là bản tham chiếu của Dũng, CHƯA được Châu xác nhận adjudication; cần đối chiếu từng frame trước khi dùng làm gold đã duyệt. Không xoá hoặc thay XML gốc để làm tăng đồng thuận.
+
+Phiếu QA chính dùng 60 mẫu c03-c10 của Châu: 1 lỗi chính QC1-02 ở c08 f5 track 9 (crosswalk xuất polyline thay vì polygon), tương ứng 1/60 = 1,67%. Có thêm 4 ghi nhận nhẹ: c05 track 7 ngoài/che tạm (2 đoạn), c04 lane track 1 trượt đỉnh f18-f19, c07 traffic_light track 28 chỉ một frame và thiếu color. Giữ mã/mức lỗi theo reviewer; chưa tự đổi mức hoặc đóng lỗi. Những ghi nhận này không được xoá bởi xác nhận 6 ca EC trước đó.
+
+Đã sửa XML EC-05/06 ở c09/c10 sau bản review. Các mẫu c10 track 2 f12/f15 trong phiếu Châu là kết quả trước sửa, chưa phải kiểm lại bản XML mới. Giữ nguyên dấu vết review, không đánh dấu đã tái kiểm.
