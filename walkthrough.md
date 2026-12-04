@@ -10,7 +10,7 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 
 | Thành viên | Vai trò (Round 1) | Clip phụ trách | Nhiệm vụ xuyên suốt |
 | :--- | :--- | :--- | :--- |
-| **Mem 1** | **Annotator 1 + Data Lead** | `c01`, `c02` (overlap) + `c03`, `c04` (riêng) = **80 frame** | Điều phối Task 0: gom `raw/`, giữ `sources.csv`, chạy `make_clips.py` & `check_dataset.py`, tạo task CVAT, giải trình nguồn với coach lúc 10:05. Gán độc lập 4 clip. |
+| **Mem 1** | **Annotator 1 + Data Lead** | `c01`, `c02` (overlap) + `c03`, `c04` (riêng) = **80 frame** | Điều phối Task 0: tự cắt `c01–c02`, giữ `sources.csv`, ghép `contact_sheet.jpg` (`make_clips.py --contact-sheet-only`) & chạy `check_dataset.py`, tạo task CVAT, giải trình nguồn với coach lúc 10:05. Gán độc lập 4 clip. |
 | **Mem 2** | **Annotator 2** | `c01`, `c02` (overlap) + `c05`, `c06` (riêng) = **80 frame** | Hỗ trợ lọc/tải video Creative Commons (nếu thiếu) ở Task 0; gán độc lập 4 clip; ghi nhận edge case. |
 | **Mem 3** | **Annotator 3** | `c01`, `c02` (overlap) + `c07`, `c08` (riêng) = **80 frame** | Hỗ trợ kiểm tra chất lượng frame & chạy pre-label thử nghiệm ở Task 2; gán độc lập 4 clip; ghi nhận edge case. |
 | **Mem 4** | **Reviewer / QA** | `c09` (riêng) = **20 frame** | Gán `c09`; kiểm chéo clip riêng của các Annotator (ghi mã lỗi QC); chốt **team-gold** cho `c01`, `c02`; chủ trì kiểm mẫu ≥ 60 nhãn & `QCD-25…27` ở Task 6. |
@@ -164,7 +164,7 @@ Tài liệu hướng dẫn từng bước cho nhóm **5 người** thực hiện
 ### 12:20–13:00 (40′) · Present, Nộp bài & Cuối buổi
 - **12:20–12:50 (30′) Present:** Nhóm chủ động giơ tay xung phong trình bày (4′ nói + 1′ hỏi đáp) để nhận **+4 điểm cộng** (tối đa 6 suất).
 - **12:50–13:00 (10′) Kết thúc:**
-  - Nộp đủ 8 hạng mục lên **Google Drive của nhóm** (xem checklist dưới).
+  - Nộp đủ 9 hạng mục lên **Google Drive của nhóm** (xem checklist dưới).
   - Mỗi cá nhân tự làm **Exit ticket (3 câu)** trên form lớp và **Retro (3 câu)**.
 
 ---
