@@ -104,7 +104,7 @@ def build_contact_sheet(
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Cut 20-frame clips from sources.csv using ffmpeg.")
-    parser.add_argument("--sources", default="sources.csv", help="Path to sources.csv")
+    parser.add_argument("--sources", default="submissions/sources.csv", help="Path to sources.csv")
     parser.add_argument("--raw-dir", default="raw", help="Directory containing raw videos")
     parser.add_argument("--out-dir", default="frames", help="Output directory for extracted frames")
     parser.add_argument("--team", default="teamA", help="Team prefix for frame filenames")

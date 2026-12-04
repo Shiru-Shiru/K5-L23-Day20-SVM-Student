@@ -59,7 +59,7 @@ def main() -> int:
     parser.add_argument("--video", help="Direct path to a single raw video (e.g. raw/v03.mp4)")
     parser.add_argument("--clip", help="Clip ID when using --video (e.g. c03)")
     parser.add_argument("--start", help="Start timestamp hh:mm:ss when using --video (e.g. 00:01:23)")
-    parser.add_argument("--sources", default="sources.csv", help="Path to sources.csv")
+    parser.add_argument("--sources", default="submissions/sources.csv", help="Path to sources.csv")
     parser.add_argument("--raw-dir", default="raw", help="Directory containing raw videos")
     parser.add_argument("--out-dir", default="frames", help="Output directory for frames")
     parser.add_argument("--team", default="teamA", help="Team prefix for frame filenames")

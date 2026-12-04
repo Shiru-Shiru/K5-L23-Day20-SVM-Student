@@ -138,7 +138,7 @@ def check_frames(rows: list[dict[str, str]], frames_dir: Path, expected_width: i
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Check dataset compliance (QCD-25, QCD-27).")
-    parser.add_argument("--sources", default="sources.csv", help="Path to sources.csv")
+    parser.add_argument("--sources", default="submissions/sources.csv", help="Path to sources.csv")
     parser.add_argument("--frames-dir", default="frames", help="Path to frames/ directory")
     args = parser.parse_args()
 
