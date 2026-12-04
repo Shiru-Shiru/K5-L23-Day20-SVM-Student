@@ -1,6 +1,7 @@
 ec_id,clip_id,frame,description,annotator_choices,triage_type,cr_id,status
-EC-01,c09,4,Vach crosswalk bi xe o to trang va nhieu xe may che mat hon 50% dien tich,Ann1 giu 1 polygon + occluded=1; Ann2 tach thanh 2 manh nho,B,,open
-EC-02,c09,15,Vach lane dut net ben phai bi xe may che kin phan duoi khung hinh nhieu frame lien tiep,Ann1 van noi suy va bat occluded=1; Ann2 ngat track som,B,,open
-EC-03,c09,14,Den giao thong o rat xa phia truoc (<15px) kho xac dinh ro mau do/vang,Ann1 gan traffic_light color=red; Ann2 bo qua vi qua nho/mo,C,,open
-EC-04,c10,12,Ban dem anh den pha o to va xe may lam loa vach lane trang giua duong,Ann1 gan color=white; Ann2 chuyen color=unknown trong 2 frame loa,B,,open
-EC-05,c10,10,Vach lane sat le phai bi xe taxi xanh va xe may che kin tu frame 6 den frame 19,Ann1 bat occluded=1 giu track; Ann2 danh outside=1 ket thuc track,B,,open
+EC-01,c01,0,Vach lane dut net bi xe may che nhieu dan den lech polyline 10.49px va chenh lech so track (F1=0.205),Son gan 1 polyline lien mach cho ca tuyen lan; Dung tach thanh nhieu track nho theo tung doan vach,B,,open
+EC-02,c01,5,Thuoc tinh lane.style khong dong thuan (Cohen kappa=0.000) o doan vach mo va bi xe che,Son chon style=dashed; Dung chon style=solid/unknown,B,,open
+EC-03,c02,0,Vach lane bi o to va xe may che gan het khien F1 lane=0.000 du traffic_sign dat 0.970,Mot nguoi van noi suy ve lane bi che; nguoi con lai bo qua khong gan,B,,open
+EC-04,c09,4,Vach crosswalk bi o to trang va xe may che >50% dien tich,Giu 1 polygon duy nhat + bat occluded=1 hay tach thanh 2 manh nho,B,,open
+EC-05,c09,14,Den giao thong o rat xa phia truoc (<15px) kho xac dinh ro mau do/vang,Gan traffic_light color=red hay bo qua vi kich thuoc qua nho/mo,C,,open
+EC-06,c10,10,Vach lane sat le phai ban dem bi xe taxi va xe may che kin tu frame 6 den frame 19,Bat occluded=1 giu nguyen track hay danh outside=1 ket thuc track som,B,,open
